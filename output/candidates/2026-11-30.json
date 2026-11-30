@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T07:15:00+09:00",
+  "candidates": [
+    {
+      "index": 1,
+      "title": "84-Foot Rogue Wave Shatters Everything Scientists Thought They Knew About the Ocean (Video)",
+      "url": "https://www.surfer.com/news/84-foot-rogue-wave-draupner-video",
+      "feed": "surfer.com",
+      "published": "2026-11-30",
+      "topic": "파도/스펙터클",
+      "headlineType": "반전형",
+      "metric": "조회수",
+      "reason": "1995년 노르웨이 드라우프너 가스 플랫폼에서 레이저로 기록된 84피트짜리 파도는 당시 과학계가 '전설'로 취급했지만, 옥스퍼드와 조지아텍 연구진이 실험실에서 재현해 교차하는 파도가 에너지를 집중시키면 실제로 일어날 수 있는 현상임을 입증했다. '불가능하다고 믿었던 게 사실이었다'는 반전과 구체적 수치(유의파고의 두 배 이상)가 받쳐주는 과학 소재라 서퍼가 아닌 사람도 공유할 크로스오버 소재다. 발행일이 오늘이라 신선도가 가장 높다.",
+      "status": "pending"
+    },
+    {
+      "index": 2,
+      "title": "Super El Niño King Tides Rip Laguna Beach Lifeguard Tower From Its Foundation in Thanksgiving Swell (Video)",
+      "url": "https://www.surfer.com/news/super-el-nino-king-tides-laguna-tower-video",
+      "feed": "surfer.com",
+      "published": "2026-11-28",
+      "topic": "안전/시설",
+      "headlineType": "경고형",
+      "metric": "조회수",
+      "reason": "추수감사절 아침 라구나비치에서 킹타이드와 겹친 스웰이 안전요원 감시탑 패널을 하나씩 뜯어내다 결국 구조물 전체를 쓰러뜨리는 장면이 영상으로 고스란히 남았다. 모래가 완전히 사라진 해변, 기상청의 '중대 침수' 경고, 안전관리책임자의 공식 발언까지 사실관계가 명확해 자연재해 경고형 헤드라인이 바로 나온다. 한국 해안도 겨울철 고파고 침수 피해가 반복돼 구조가 같은 유사관련 소재다.",
+      "status": "pending"
+    },
+    {
+      "index": 3,
+      "title": "La Jolla Surfer Mobbed by Playful Seal Pups During Historic King Tides (Video)",
+      "url": "https://www.surfer.com/news/la-jolla-surfer-seal-pups-king-tides-video",
+      "feed": "surfer.com",
+      "published": "2026-11-29",
+      "topic": "해양생물",
+      "headlineType": "공감형",
+      "metric": "댓글",
+      "reason": "역대급 킹타이드로 수위가 8.11피트까지 오른 라호야 칠드런스풀에서 아기 물범들이 패들 중인 서퍼를 둘러싸고 장난치듯 다가온 장면이 영상으로 잡혔다. 위협적인 해양생물 소재와 달리 '귀엽다'는 반응을 바로 끌어낼 수 있는 공감형 훅이고, NOAA의 '야생동물에 다가가지 말라'는 가이드라인과의 대비도 댓글 소재가 된다. 12월15일부터 번식기 통제 구역이 되는 시점과도 맞물려 타이밍이 좋다.",
+      "status": "pending"
+    },
+    {
+      "index": 4,
+      "title": "McKenzie Bowden Is the Best Surfer In Berlin",
+      "url": "https://stabmag.com/features/mckenzie-bowden-is-the-best-surfer-in-berlin/",
+      "feed": "stabmag.com",
+      "published": "2026-11-28",
+      "topic": "인물/셀럽",
+      "headlineType": "반전형",
+      "metric": "저장",
+      "reason": "25만 팔로워를 보유한 프로 서퍼 맥켄지 보우덴이 파도가 없는 내륙 도시 베를린에 살고 있다는 설정 자체가 반전이고, 헤어브랜드 스폰서십과 콘텐츠 수입 구조까지 구체적으로 나와 있어 '서핑 안 해도 서퍼로 먹고사는 법'이라는 저장형 앵글이 바로 나온다. 어제 후보에 올랐지만 제작까지 가지 않아 훅이 죽지 않은 상태로 재추천한다.",
+      "status": "pending"
+    },
+    {
+      "index": 5,
+      "title": "Why do waves roar when they break?",
+      "url": "https://www.surfertoday.com/surfing/why-do-waves-roar-when-they-break",
+      "feed": "surfertoday.com",
+      "published": "2026-11-25",
+      "topic": "파도/스펙터클",
+      "headlineType": "질문형",
+      "metric": "저장",
+      "reason": "파도가 부서질 때 나는 '쏴아' 소리가 사실은 수백만 개의 공기방울이 각자 다른 주파수로 진동하며 만드는 소음이라는 과학적 설명을 지름 6mm 공기방울은 543Hz, 1mm는 3.3kHz라는 구체적 수치로 보여준다. 매일 바다를 보는 서퍼라면 한 번쯤 궁금했을 질문을 과학으로 풀어주는 상식형 콘텐츠라 저장 지표에 적합하고, 시의성이 없어 언제 올려도 훅이 죽지 않는다.",
+      "status": "pending"
+    }
+  ]
+}
