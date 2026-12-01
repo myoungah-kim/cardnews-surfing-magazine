@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T07:12:00+09:00",
+  "candidates": [
+    {
+      "index": 1,
+      "title": "John, Andy Or Curren: Who Is Surfing's Second Best?",
+      "url": "https://stabmag.com/premium/john-andy-or-curren-who-is-surfings-second-best/",
+      "feed": "stabmag.com",
+      "published": "2026-12-01",
+      "topic": "인물/셀럽",
+      "headlineType": "비교형",
+      "metric": "댓글",
+      "reason": "켈리 슬레이터가 없었다고 가정하면 역대 넘버원은 누구인가를 Stab 멤버 투표와 업계 인사 코멘트로 랭킹화한 글로, 존 존 플로렌스가 53%로 압도적 1위, 톰 커렌과 앤디 아이언스가 2·3위를 다툰다는 구체적 수치가 바로 비교형 헤드라인으로 이어진다. 야고 도라·콜로헤 안디노 등 현역 프로의 실명 인용이 풍부해 댓글 논쟁(누가 진짜 2등인가)을 유발하기 좋다.",
+      "status": "pending"
+    },
+    {
+      "index": 2,
+      "title": "14 Bay Area Homes Evacuated as Massive Waves and King Tides Erode Pacifica Bluffs",
+      "url": "https://www.surfer.com/news/pacifica-cliff-erosion-bay-area-homes-evacuated-king-tides",
+      "feed": "surfer.com",
+      "published": "2026-12-01",
+      "topic": "안전/시설",
+      "headlineType": "경고형",
+      "metric": "조회수",
+      "reason": "추수감사절 킹타이드와 엘니뇨 스웰이 겹쳐 캘리포니아 퍼시피카의 부두 절반이 붕괴하고 해안가 주택 14채가 대피령을 받은 사건으로, 시장이 '이 지역은 다시 사람이 살 수 없을지도 모른다'고 경고한 발언까지 사실관계가 명확하다. 한국도 매년 겨울 동해안 고파고 침수 피해가 반복돼 구조가 같은 유사관련 소재이고, 드론 영상이 있어 시각적 충격도 크다.",
+      "status": "pending"
+    },
+    {
+      "index": 3,
+      "title": "Mike Love, The Beach Boys co-founder who helped shape American pop music, dies at 85",
+      "url": "https://www.surfertoday.com/surfing/mike-love-the-beach-boys-biography",
+      "feed": "surfertoday.com",
+      "published": "2026-11-30",
+      "topic": "문화/무비",
+      "headlineType": "결과암시형",
+      "metric": "팔로우",
+      "reason": "'서핀 유에스에이', '카모' 등으로 서핑을 전 세계 대중문화의 이미지로 만든 비치보이스 공동창립자 마이크 러브가 85세로 세상을 떠났다. 서퍼가 아니어도 아는 노래와 밴드라 비서퍼 유입(크로스오버) 효과가 크고, 6번의 결혼·형제간 저작권 소송 등 서사적 디테일도 풍부해 팔로우 전환을 노리기 좋은 소재다.",
+      "status": "pending"
+    },
+    {
+      "index": 4,
+      "title": "Did Parenthood Kill the Great Australian Surf Road Trip?",
+      "url": "https://tracksmag.com.au/did-parenthood-kill-the-great-australian-surf-road-trip",
+      "feed": "tracksmag.com.au",
+      "published": "2026-11-30",
+      "topic": "씬/담론",
+      "headlineType": "공감형",
+      "metric": "저장",
+      "reason": "아이 둘을 키우며 서핑 로드트립이 어떻게 달라졌는지를 솔직하게 풀어낸 에세이로, 장비 대신 기저귀와 유모차가 차를 채우는 디테일이 구체적이라 아이를 키우며 서핑을 포기 못 하는 2050대 한국 서퍼들이 바로 공감할 소재다. 결말이 '포기가 아니라 형태가 바뀐다'는 희망적 메시지라 저장·공유 유도에도 적합하다.",
+      "status": "pending"
+    },
+    {
+      "index": 5,
+      "title": "Surf Stats: How Pedro Mattos Is Bringing Data to Pro Surfing",
+      "url": "https://tracksmag.com.au/the-surf-stats-how-pedro-mattos-is-bringing-data-to-pro-surfing",
+      "feed": "tracksmag.com.au",
+      "published": "2026-11-29",
+      "topic": "씬/담론",
+      "headlineType": "반전형",
+      "metric": "댓글",
+      "reason": "친구들과의 판타지 서핑 리그에서 이기려고 혼자 만든 데이터 사이트가 어느새 켈리 슬레이터까지 챙겨 보는 프로 서핑의 분석 도구가 됐다는 반전이 있다. AI 심판 도입에 찬성한다는 입장까지 더해져 '서핑 채점 논란'에 민감한 독자들의 댓글을 끌어낼 수 있는 씬/담론 소재다.",
+      "status": "pending"
+    }
+  ]
+}
