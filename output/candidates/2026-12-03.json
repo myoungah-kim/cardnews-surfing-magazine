@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T07:12:00+09:00",
+  "candidates": [
+    {
+      "index": 1,
+      "title": "Watch: John Florence, Jack Robinson And Italo Ferreira Trade Blows On The North Shore",
+      "url": "https://stabmag.com/elsewhere/watch-john-florence-jack-robinson-and-italo-ferreira-trade-blows-on-the-north-shore/",
+      "feed": "stabmag.com",
+      "published": "2026-12-02",
+      "topic": "씬/담론",
+      "headlineType": "수치충격형",
+      "metric": "조회수",
+      "reason": "2019년 이후 처음으로 남자 월드타이틀이 파이프라인에서 결정되고, 여전히 6명이 수학적으로 타이틀을 다툰다는 구체적 숫자가 바로 후킹이 된다. 존 존 플로렌스·잭 로빈슨·이탈로 페레이라 등 국내 WSL 팬도 아는 이름이라 크로스오버 유입도 가능하다.",
+      "status": "pending"
+    },
+    {
+      "index": 2,
+      "title": "Kelly Slater & Quiksilver: 'The Long Goodbye'",
+      "url": "https://stabmag.com/stabcinema/kelly-slater-quiksilver-the-long-goodbye/",
+      "feed": "stabmag.com",
+      "published": "2026-12-01",
+      "topic": "인물/셀럽",
+      "headlineType": "결과암시형",
+      "metric": "팔로우",
+      "reason": "2013년, 41세의 켈리 슬레이터가 혼자 파도를 기다리며 퀵실버를 떠날 결심을 굳히던 순간을 다룬 다큐 에피소드로, 11개 월드타이틀·3% 지분 거래 등 구체적 서사가 풍부하다. 비서퍼도 아는 이름값이 커 팔로우 전환에 적합하고, premium 태그가 붙어 있지만 허브형이 아닌 완결된 단독 기사라 하드컷 대상이 아니다.",
+      "status": "pending"
+    },
+    {
+      "index": 3,
+      "title": "Yago Dora Unleashes on Endless Surf's Largest Wave Pool Yet in Brazil (Video)",
+      "url": "https://www.surfer.com/news/yago-dora-endless-surf-brazil-pool-video",
+      "feed": "surfer.com",
+      "published": "2026-12-01",
+      "topic": "씬/담론",
+      "headlineType": "수치충격형",
+      "metric": "조회수",
+      "reason": "남반구 최대 규모 웨이브풀(ES48)을 세계챔피언 야고 도라가 직접 테스트하며 시간당 최대 700개 파도, 25초 라이딩 같은 구체적 수치를 공개한다. 한국에도 웨이브파크가 있어 독자 관련성이 직접적이고 영상미도 강하다.",
+      "status": "pending"
+    },
+    {
+      "index": 4,
+      "title": "Sneaker Wave Mauls Beachgoer as King Tides and El Niño Surf Hammer California Coast (Video)",
+      "url": "https://www.surfer.com/news/sneaker-wave-california-king-tides-video",
+      "feed": "surfer.com",
+      "published": "2026-12-01",
+      "topic": "안전/시설",
+      "headlineType": "경고형",
+      "metric": "저장",
+      "reason": "예고 없이 덮친 파도에 해변 방문객이 휩쓸리는 영상과, NOAA의 엘니뇨 해수면 상승(6~12인치) 수치가 함께 있어 경고형 훅이 뚜렷하다. 한국 동해안 겨울 고파고·월파 피해와 구조가 같아 유사 관련성이 높고, 12/23~25 추가 킹타이드 일정까지 있어 '겨울 바다 안전' 저장용 콘텐츠로 적합하다.",
+      "status": "pending"
+    },
+    {
+      "index": 5,
+      "title": "The Fight Is On To Save A Pristine Reef 200 Miles Off The Australian Coast",
+      "url": "https://www.surfer.com/news/fight-to-save-scott-reef-200-miles-off-australia-coast",
+      "feed": "surfer.com",
+      "published": "2026-12-01",
+      "topic": "환경",
+      "headlineType": "경고형",
+      "metric": "댓글",
+      "reason": "세계에 몇 안 남은 '손대지 않은 파도'가 가스 개발(최대 57개 시추공, 900km 파이프라인)로 사라질 위기라는 구체적 수치와 유명 서퍼들의 원정 다큐가 결합돼 있다. 개발 찬반 논쟁 소재라 댓글을 끌어내기 좋고, 서프 브랜드 계정이 환경 메시지를 던지는 선례로도 적합하다.",
+      "status": "pending"
+    }
+  ]
+}
