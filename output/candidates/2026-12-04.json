@@ -1,21 +1,33 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T07:12:00+09:00",
+  "generatedAt": "2026-12-04T20:10:00+09:00",
   "candidates": [
     {
       "index": 1,
-      "title": "Watch: John Florence, Jack Robinson And Italo Ferreira Trade Blows On The North Shore",
-      "url": "https://stabmag.com/elsewhere/watch-john-florence-jack-robinson-and-italo-ferreira-trade-blows-on-the-north-shore/",
+      "title": "42 Surfers And 413 Feet Of Fiberglass At Waimea Bay",
+      "url": "https://stabmag.com/news/42-surfers-and-314-feet-of-fiberglass-at-waimea-bay/",
       "feed": "stabmag.com",
-      "published": "2026-12-02",
-      "topic": "씬/담론",
-      "headlineType": "수치충격형",
+      "published": "2026-12-04",
+      "topic": "파도/스펙터클",
+      "headlineType": "비교형",
       "metric": "조회수",
-      "reason": "남자부 월드타이틀이 2019년 이후 처음으로 파이프라인에서 결정되고, 15,000점이 걸린 가운데 6명이 수학적으로 타이틀을 다툰다는 구체적 숫자가 바로 후킹이 된다. 존 존 플로렌스·잭 로빈슨·이탈로 페레이라·야고 도라 등 WSL 팬도 아는 이름이라 크로스오버 유입도 가능해 전날에 이어 재추천한다.",
+      "reason": "에디 아이카우 초청전 개막 소식을 숫자로 풀어낸다 — 42명이 가져온 보드를 이으면 413피트, 아폴로 로켓보다 50피트가 더 길다는 비교 한 줄이 바로 후킹이 된다. 41년간 단 11번만 열린 희귀 컨테스트(개최율 27%)라는 사실과 디펜딩 챔피언 랜던 맥나마라까지 더해져 빅웨이브 팬의 조회수를 노리기 좋다.",
       "status": "pending"
     },
     {
       "index": 2,
+      "title": "Yago Dora Unleashes on Endless Surf’s Largest Wave Pool Yet in Brazil (Video)",
+      "url": "https://www.surfer.com/news/yago-dora-endless-surf-brazil-pool-video",
+      "feed": "surfer.com",
+      "published": "2026-12-01",
+      "topic": "씬/담론",
+      "headlineType": "수치충격형",
+      "metric": "조회수",
+      "reason": "남반구 최대 규모 웨이브풀(ES48, 48개 챔버)을 세계챔피언 야고 도라가 직접 테스트하며 시간당 최대 700개 파도·25초 라이딩이라는 구체적 숫자를 공개한다. 한국에도 웨이브파크가 있어 독자 관련성이 직접적이고, 유명 선수가 '검수'하는 영상이라 신뢰도와 영상미를 동시에 가져간다.",
+      "status": "pending"
+    },
+    {
+      "index": 3,
       "title": "Kelly Slater & Quiksilver: 'The Long Goodbye'",
       "url": "https://stabmag.com/stabcinema/kelly-slater-quiksilver-the-long-goodbye/",
       "feed": "stabmag.com",
@@ -23,11 +35,11 @@
       "topic": "인물/셀럽",
       "headlineType": "결과암시형",
       "metric": "팔로우",
-      "reason": "41세의 켈리 슬레이터가 프랑스 모래톱에서 혼자 파도를 기다리며 퀵실버를 떠날 결심을 굳히던 2013년 순간을 다룬 다큐로, 1990년 18세 나이에 계약한 비화와 2014년 결별까지 서사가 풍부하다. 비서퍼도 아는 이름값이 커 팔로우 전환에 적합해 전날에 이어 재추천한다.",
+      "reason": "켈리 슬레이터가 18세에 퀵실버와 계약한 1990년부터 2009년 프랑스 모래톱에서 혼자 떠날 결심을 굳히던 순간, 현금 대신 지분 3%를 택한 결정까지 24년 관계의 결말을 다큐로 풀어낸다. 비서퍼도 아는 이름값과 '그가 왜 떠났는가'라는 결말 암시형 궁금증이 강해 팔로우 전환에 적합하다.",
       "status": "pending"
     },
     {
-      "index": 3,
+      "index": 4,
       "title": "The Fight Is On To Save A Pristine Reef 200 Miles Off The Australian Coast",
       "url": "https://www.surfer.com/news/fight-to-save-scott-reef-200-miles-off-australia-coast",
       "feed": "surfer.com",
@@ -35,31 +47,19 @@
       "topic": "환경",
       "headlineType": "경고형",
       "metric": "댓글",
-      "reason": "세계에 몇 안 남은 '손대지 않은 파도'가 가스 개발(시추공 57개, 파이프라인 900km)로 사라질 위기라는 구체적 수치가 있다. 2009년 같은 해역에서 74일간 하루 2,000배럴이 유출된 전례까지 있어 개발 찬반 논쟁을 끌어내기 좋아 전날에 이어 재추천한다.",
-      "status": "pending"
-    },
-    {
-      "index": 4,
-      "title": "Sneaker Wave Mauls Beachgoer as King Tides and El Niño Surf Hammer California Coast (Video)",
-      "url": "https://www.surfer.com/news/sneaker-wave-california-king-tides-video",
-      "feed": "surfer.com",
-      "published": "2026-12-01",
-      "topic": "안전/시설",
-      "headlineType": "경고형",
-      "metric": "저장",
-      "reason": "예고 없이 덮친 파도에 해변 방문객이 휩쓸리는 영상과 NOAA의 엘니뇨 해수면 상승(6~12인치) 수치가 결합돼 경고형 훅이 뚜렷하다. 한국 동해안 겨울 고파고·월파 피해와 구조가 같아 유사 관련성이 높고, 12/23~25 추가 킹타이드 일정까지 있어 '겨울 바다 안전' 저장용 콘텐츠로 전날에 이어 재추천한다.",
+      "reason": "세계에 몇 안 남은 '손대지 않은 파도'인 스콧 리프가 가스 개발(900km 해저 파이프라인)로 사라질 위기라는 구체적 수치가 있고, 솔리 베일리 등 유명 서퍼들이 직접 원정해 만든 다큐까지 결합돼 있다. 개발 찬반이 갈릴 만한 소재라 댓글을 끌어내기 좋다.",
       "status": "pending"
     },
     {
       "index": 5,
-      "title": "France's 30-Minute 'Jell-O Wave' Looks Like Willy Wonka's Chocolate River (Video)",
-      "url": "https://www.surfer.com/news/sickos-surf-tidal-bore-france-video",
+      "title": "Brutal Mavericks Wipeouts Expose Big Wave Surfing’s Hidden Concussion Crisis",
+      "url": "https://www.surfer.com/news/mavericks-wipeouts-concussions-healing-brainwaves-hyperbaric-chamber",
       "feed": "surfer.com",
-      "published": "2026-12-02",
-      "topic": "파도/스펙터클",
-      "headlineType": "비교형",
-      "metric": "조회수",
-      "reason": "보르도 인근 지롱드 하구에서 밀물이 강을 거슬러 올라가며 만드는 '르 마스카레' 조수파는 한 번 타면 최대 30분, 시속 9~19마일, 높이 2.4m에 달해 숫자 자체가 충격적이다. '파도가 초 단위'인 통념을 뒤집는 희귀 스펙터클이라 조회수용으로 확보한다.",
+      "published": "2026-12-04",
+      "topic": "안전/시설",
+      "headlineType": "현실폭로형",
+      "metric": "저장",
+      "reason": "빅웨이브 서퍼들이 익수보다 더 흔하게 겪는다는 뇌진탕 위험을 본인도 뇌손상을 겪은 매버릭스 사진가 오드리 램비다키스의 비영리단체(Healing Brainwaves Foundation) 활동으로 풀어낸다. 안에 있는 사람만 아는 숨은 위험이라는 현실폭로형 훅이 뚜렷해 안전 정보 저장 수요에 맞는다.",
       "status": "pending"
     }
   ]
