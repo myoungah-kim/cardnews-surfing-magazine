@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T08:30:00+09:00",
+  "candidates": [
+    {
+      "index": 1,
+      "title": "Mexican Surfer Wins World Junior Title On Medina Trade-In",
+      "url": "https://stabmag.com/hardware/mexican-surfer-wins-world-junior-title-on-medina-trade-in/",
+      "feed": "stabmag.com",
+      "published": "2026-12-05",
+      "topic": "인물/셀럽",
+      "headlineType": "반전형",
+      "metric": "조회수",
+      "reason": "18세 루카스 캐시티가 가브리엘 메디나가 쓰던 보드(브리트 메릭이 메디나를 위해 깎은 보드)를 물려받아 그 보드로 멕시코 최초의 월드 주니어 챔피언이 됐다. 결승에서 2027 CT 진출권자 라이언 카이날로를 꺾었고 가는 길에 휴이 본까지 제쳤다는 구체적 전적이 있어, '메디나가 버린 보드로 챔피언'이라는 반전 한 줄이 비서퍼에게도 클릭 요인이 된다.",
+      "status": "pending"
+    },
+    {
+      "index": 2,
+      "title": "2026/27 Eddie Aikau Big Wave Invitational Opens at Waimea Bay",
+      "url": "https://www.surfer.com/news/eddie-aikau-2026-27-opening-ceremony-heat-draw",
+      "feed": "surfer.com",
+      "published": "2026-12-05",
+      "topic": "파도/스펙터클",
+      "headlineType": "결과암시형",
+      "metric": "저장",
+      "reason": "41년 역사상 단 11번(27%)만 열린 전설적 빅웨이브 대회가 이번 시즌 12월 6일~3월 4일 개최 윈도우를 열었다. 파고 40피트 이상이 하루 종일 유지돼야 한다는 선별 조건과 창시자 조카 하아 아이카우의 인용문까지 더해져 대회 트리비아로 저장 수요가 있다. 어제 후보였던 stabmag의 같은 개막식 기사(42 Surfers And 413 Feet Of Fiberglass)와 동일 사건이므로 제작 시 둘 중 하나만 선택할 것.",
+      "status": "pending"
+    },
+    {
+      "index": 3,
+      "title": "Great Pacific Garbage Patch Explodes to Twice the Size of Texas",
+      "url": "https://www.surfer.com/news/great-pacific-garbage-patch-twice-texas",
+      "feed": "surfer.com",
+      "published": "2026-12-04",
+      "topic": "환경",
+      "headlineType": "수치충격형",
+      "metric": "댓글",
+      "reason": "태평양 거대 쓰레기섬이 텍사스의 2배(프랑스의 3배), 1.8조 개의 플라스틱 조각, 10만 톤 규모로 커졌다는 수치충격형 훅이다. NOAA와 오션클린업의 7년 연구 등 출처가 명확한 수치가 풍부해 사실 밀도가 높고, 환경 이슈 특유의 찬반 반응을 끌어내기 좋아 댓글을 노리기 좋다.",
+      "status": "pending"
+    },
+    {
+      "index": 4,
+      "title": "John John Florence Finds Mythic Galápagos Lineup After 457 Days at Sea (Video)",
+      "url": "https://www.surfer.com/news/john-john-florence-surfs-galapagos-video",
+      "feed": "surfer.com",
+      "published": "2026-12-04",
+      "topic": "인물/셀럽",
+      "headlineType": "공감형",
+      "metric": "팔로우",
+      "reason": "세계챔피언 존 존 플로렌스가 요트 Vela로 457일째 항해 중 갈라파고스에서 파도를 찾았고, 아들 다윈이 처음으로 아빠와 함께 파도를 탔다. '월드타이틀은 한순간이지만 이 기억은 더 오래갈 것'이라는 서사가 비서퍼도 아는 이름값과 결합돼 팔로우 전환에 적합하다.",
+      "status": "pending"
+    },
+    {
+      "index": 5,
+      "title": "Crocodile Attacks Tourist at Mexico Beach Resort as Bystanders Fight Off Beast in Terrifying Video",
+      "url": "https://www.surfer.com/news/crocodile-attacks-tourist-cozumel-video",
+      "feed": "surfer.com",
+      "published": "2026-12-04",
+      "topic": "해양생물",
+      "headlineType": "경고형",
+      "metric": "조회수",
+      "reason": "멕시코 코수멜 리조트 해변에서 악어가 68세 캐나다 관광객을 물었고 투숙객들이 의자와 돌을 던지고 맨손으로 싸워 구조했다. 같은 해변에서 올해 4월과 11월에도 유사 공격이 있었다는 반복 패턴이 있어 서프 여행 안전 경고로 조회수를 노리기 좋다. 영상 자체가 자극적이므로 카드 배경은 공격 장면이 아닌 경고성 비주얼로 완화할 것을 권고한다.",
+      "status": "pending"
+    }
+  ]
+}
