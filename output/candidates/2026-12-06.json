@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T07:12:00+09:00",
+  "candidates": [
+    {
+      "index": 1,
+      "title": "2026/27 Eddie Aikau Big Wave Invitational Opens at Waimea Bay",
+      "url": "https://www.surfer.com/news/eddie-aikau-2026-27-opening-ceremony-heat-draw",
+      "feed": "surfer.com",
+      "published": "2026-12-05",
+      "topic": "파도/스펙터클",
+      "headlineType": "결과암시형",
+      "metric": "저장",
+      "reason": "41년 역사상 단 11번(27%)만 열린 전설적 빅웨이브 대회가 12월 6일부터 3월 4일까지 개최 윈도우를 열었다. 파고 40피트 이상이 하루 종일 유지돼야 한다는 희소한 개최 조건이 있어 '올해는 열릴까'라는 결과암시형 궁금증을 자극하고, 대회 트리비아 자체로 저장 수요가 있다.",
+      "status": "pending"
+    },
+    {
+      "index": 2,
+      "title": "France's 30-Minute 'Jell-O Wave' Looks Like Willy Wonka's Chocolate River (Video)",
+      "url": "https://www.surfer.com/news/sickos-surf-tidal-bore-france-video",
+      "feed": "surfer.com",
+      "published": "2026-12-02",
+      "topic": "파도/스펙터클",
+      "headlineType": "비교형",
+      "metric": "조회수",
+      "reason": "프랑스 보르도 인근 지롱드 하구에서 밀물이 강을 거슬러 올라가며 만드는 '르 마스카레' 조수파는 갈색 물빛 때문에 윌리 웡카의 초콜릿 강처럼 보인다. 시속 9~19마일로 흐르며 최고 8피트 높이, 한 번 타면 30분까지 이어진다는 구체적 수치가 있어 서퍼가 아니어도 신기해서 클릭할 비주얼 훅이다.",
+      "status": "pending"
+    },
+    {
+      "index": 3,
+      "title": "Brutal Mavericks Wipeouts Expose Big Wave Surfing's Hidden Concussion Crisis",
+      "url": "https://www.surfer.com/news/mavericks-wipeouts-concussions-healing-brainwaves-hyperbaric-chamber",
+      "feed": "surfer.com",
+      "published": "2026-12-04",
+      "topic": "안전/시설",
+      "headlineType": "현실폭로형",
+      "metric": "댓글",
+      "reason": "매버릭스 사진가 오드리 램비다키스가 본인의 뇌진탕 경험을 계기로 빅웨이브 서퍼들의 숨은 뇌진탕을 알아보고 'Healing Brainwaves' 비영리단체를 만들어 고압산소 챔버까지 매버릭스에 들여왔다는 구체적 서사다. 다들 익수만 걱정하지 뇌진탕은 모른다는 현실폭로형 훅이 있고, '그만큼 위험을 감수할 가치가 있나'라는 찬반 댓글을 끌기 좋다.",
+      "status": "pending"
+    },
+    {
+      "index": 4,
+      "title": "Yago Dora Unleashes on Endless Surf's Largest Wave Pool Yet in Brazil (Video)",
+      "url": "https://www.surfer.com/news/yago-dora-endless-surf-brazil-pool-video",
+      "feed": "surfer.com",
+      "published": "2026-12-01",
+      "topic": "안전/시설",
+      "headlineType": "수치충격형",
+      "metric": "팔로우",
+      "reason": "세계챔피언 야고 도라가 남반구 최대 규모라는 브라질 ES48 웨이브풀에서 첫 테스트를 했다. 48개 공압 챔버, 시간당 최대 700개 파도, 236미터 라이딩 거리 등 구체적 스펙이 있고 멕시코·플로리다에 추가 설치가 예정돼 있어, 한국에도 웨이브파크가 있는 독자에게 '다음은 어디'라는 궁금증으로 팔로우 전환에 적합하다.",
+      "status": "pending"
+    },
+    {
+      "index": 5,
+      "title": "John John Florence Finds Mythic Galápagos Lineup After 457 Days at Sea (Video)",
+      "url": "https://www.surfer.com/news/john-john-florence-surfs-galapagos-video",
+      "feed": "surfer.com",
+      "published": "2026-12-04",
+      "topic": "인물/셀럽",
+      "headlineType": "공감형",
+      "metric": "저장",
+      "reason": "세계챔피언 존 존 플로렌스가 요트로 457일째 항해하던 중 갈라파고스에서 파도를 찾았고, 아들 다윈이 처음으로 아빠와 함께 파도를 탔다. '월드타이틀은 한순간이지만 이 기억은 더 오래갈 것'이라는 본인 인용이 있어 비서퍼도 아는 이름값과 결합된 감성 서사로 저장·공유되기 좋다.",
+      "status": "pending"
+    }
+  ]
+}
