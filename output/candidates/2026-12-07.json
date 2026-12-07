@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T07:12:00+09:00",
+  "candidates": [
+    {
+      "index": 1,
+      "title": "22-Year-Old Surfer Killed in Shark Attack In Australia",
+      "url": "https://www.surfer.com/news/22-year-old-surfer-killed-in-shark-attack-in-australia",
+      "feed": "surfer.com",
+      "published": "2026-12-06",
+      "topic": "해양생물",
+      "headlineType": "경고형",
+      "metric": "조회수",
+      "reason": "호주 나로마 인근 핸커치프 비치에서 22살 서퍼 필립 데이비스가 추정 2.8~3.2m 백상아리에게 목숨을 잃었다. 2026년 호주에서만 6번째 상어 사망 사고이자 이 지역에서는 2014년 이후 첫 사망이며, 순찰 인력도 상어 감시 드론도 없던 무방비 해변이었다는 사실이 '이 바다, 안전한가'라는 경고형 후킹을 만든다.",
+      "status": "pending"
+    },
+    {
+      "index": 2,
+      "title": "Great Pacific Garbage Patch Explodes to Twice the Size of Texas",
+      "url": "https://www.surfer.com/news/great-pacific-garbage-patch-twice-texas",
+      "feed": "surfer.com",
+      "published": "2026-12-04",
+      "topic": "환경",
+      "headlineType": "비교형",
+      "metric": "저장",
+      "reason": "태평양 거대 쓰레기섬이 텍사스 두 배(프랑스 세 배) 크기로 커졌다는 압도적 비교 수치 하나로 승부되는 카드다. 1.8조 개 조각·10만 톤이라는 구체적 숫자와 '수프 속 후추 조각'이라는 NOAA의 비유까지 있어, 환경에 관심 없던 사람도 저장해둘 만한 충격 정보다.",
+      "status": "pending"
+    },
+    {
+      "index": 3,
+      "title": "42 Surfers And 413 Feet Of Fiberglass At Waimea Bay",
+      "url": "https://stabmag.com/news/42-surfers-and-314-feet-of-fiberglass-at-waimea-bay/",
+      "feed": "stabmag.com",
+      "published": "2026-12-04",
+      "topic": "씬/담론",
+      "headlineType": "수치충격형",
+      "metric": "댓글",
+      "reason": "2026/27 에디 아이카우 개막식에 모인 32명(+대체선수 25명)의 서프보드를 다 이어 붙이면 413피트라는 엉뚱하지만 구체적인 숫자 하나로 승부하는 카드다. 가장 긴 보드(11'7')와 가장 짧은 보드(9'), 쿼드핀 비율(79%) 같은 디테일이 보드 마니아들의 댓글 논쟁을 부르기 좋다.",
+      "status": "pending"
+    },
+    {
+      "index": 4,
+      "title": "Ocean whirlpools explained: how dangerous are they?",
+      "url": "https://www.surfertoday.com/surfing/ocean-whirlpools-explained",
+      "feed": "surfertoday.com",
+      "published": "2026-12-03",
+      "topic": "안전/시설",
+      "headlineType": "현실폭로형",
+      "metric": "저장",
+      "reason": "'바다 소용돌이가 배를 바닥까지 빨아들인다'는 통념을 뒤집는 안전 정보 카드다. 메인주 올드 소우(지름 250피트 이상)·스코틀랜드 코리브레칸 등 실제 소용돌이 사례와 리커런트와 구분하는 법·대처법까지 담겨 있어, 바다에 들어가는 사람이라면 저장해둘 체크리스트형 정보다.",
+      "status": "pending"
+    },
+    {
+      "index": 5,
+      "title": "Mexican Surfer Wins World Junior Title On Medina Trade-In",
+      "url": "https://stabmag.com/hardware/mexican-surfer-wins-world-junior-title-on-medina-trade-in/",
+      "feed": "stabmag.com",
+      "published": "2026-12-05",
+      "topic": "인물/셀럽",
+      "headlineType": "반전형",
+      "metric": "팔로우",
+      "reason": "멕시코 출신 18살 루카스 카시티가 세계 주니어 챔피언십에서 가브리엘 메디나가 쓰다가 넘겨준 보드로 우승하며 멕시코 최초 타이틀을 따냈다. '스타 선수가 넘겨준 장비로 역사를 썼다'는 반전형 서사에 메디나라는 이름값이 붙어, 서핑을 잘 모르는 사람도 클릭할 크로스오버 소재다.",
+      "status": "pending"
+    }
+  ]
+}
