@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T07:12:00+09:00",
+  "candidates": [
+    {
+      "index": 1,
+      "title": "22-Year-Old Surfer Killed in Shark Attack In Australia",
+      "url": "https://www.surfer.com/news/22-year-old-surfer-killed-in-shark-attack-in-australia",
+      "feed": "surfer.com",
+      "published": "2026-12-06",
+      "topic": "해양생물",
+      "headlineType": "경고형",
+      "metric": "조회수",
+      "reason": "호주 나로마 인근 핸커치프 비치에서 22살 서퍼 필립 데이비스가 추정 2.8~3.2m 백상아리에게 목숨을 잃었다. 2026년 호주에서만 6번째 상어 사망 사고이자 이 지역에서는 처음 있는 사망이고, 순찰 인력도 상어 감시 드론도 없던 무방비 해변이었다는 사실이 '이 바다, 안전한가'라는 경고형 후킹을 만든다. 이틀 전부터 후보에 올랐지만 아직 제작되지 않았고 후킹이 죽지 않아 재추천한다.",
+      "status": "pending"
+    },
+    {
+      "index": 2,
+      "title": "For the First Time, Women's World Title Comes Down to Pipeline",
+      "url": "https://www.surfer.com/news/first-time-women-world-title-wsl-championship-tour-pipeline",
+      "feed": "surfer.com",
+      "published": "2026-12-07",
+      "topic": "씬/담론",
+      "headlineType": "선언형",
+      "metric": "댓글",
+      "reason": "50년 전 한 사람의 점심 제안으로 시작된 여자부 투어가, 역사상 처음으로 챔피언을 파이프라인에서 가린다. '오랫동안 가장 신나는 일'이라는 1990년 챔피언 팸 버리지의 평가와 '네가 뭔데 내 대회 운영을 가르치냐'는 말을 들었다는 패티 패니시아의 증언이 생생해 '그동안 여자부는 왜 덜 좋은 파도에서 뛰었나'라는 논쟁을 자연스럽게 끌어낸다. 몰리 피클럼과 캐리사 무어의 점수 차가 545점뿐이라 단 한 경기로 우승자가 바뀔 수 있다는 긴장감도 있다.",
+      "status": "pending"
+    },
+    {
+      "index": 3,
+      "title": "Chilean Big-Wave Charger Survived Nazaré, Then AI Footage Stole Her Moment",
+      "url": "https://www.surfer.com/news/chilean-big-wave-surfer-nazare-viral-unauthorized-ai-footage",
+      "feed": "surfer.com",
+      "published": "2026-12-07",
+      "topic": "인물/셀럽",
+      "headlineType": "현실폭로형",
+      "metric": "저장",
+      "reason": "칠레의 23살 빅웨이브 서퍼 도미니크 샤리에가 11월 20일 나자레에서 생애 최대 파도를 탔지만, 국제 매체들이 그 장면을 AI로 조작한 영상으로 바꿔 자기 이름을 붙여 퍼뜨렸다. '가장 무서웠던 바다였다'는 본인 묘사와 '노력과 희생이 결국 AI 영상으로 도용당했다'는 인스타그램 발언이 그대로 인용돼 신뢰도 높은 현실폭로형 카드가 나온다. 생성형 AI가 스포츠 영상까지 침투한 사례라 서핑을 모르는 사람도 저장해둘 경고성 정보다.",
+      "status": "pending"
+    },
+    {
+      "index": 4,
+      "title": "Terrifying 'Underwater Tornado' Rip Current Erupts Off La Jolla Shores (Video)",
+      "url": "https://www.surfer.com/news/underwater-tornado-rip-current-lajolla-video",
+      "feed": "surfer.com",
+      "published": "2026-12-08",
+      "topic": "파도/스펙터클",
+      "headlineType": "수치충격형",
+      "metric": "조회수",
+      "reason": "샌디에이고 라호야 쇼어스 앞바다에서 드론으로 촬영된 소용돌이가 '수중 토네이도'처럼 보여 화제가 됐다. 미국 해양대기청(NOAA)이 밝힌 '리커런트가 해변 구조의 80% 이상을 차지한다'는 구체적 수치가 있어 '예쁘지만 위험하다'는 수치충격형 후킹이 바로 나온다. 영상 자체가 시선을 끄는 소재라 조회수 전환이 기대된다.",
+      "status": "pending"
+    },
+    {
+      "index": 5,
+      "title": "Great Pacific Garbage Patch Explodes to Twice the Size of Texas",
+      "url": "https://www.surfer.com/news/great-pacific-garbage-patch-twice-texas",
+      "feed": "surfer.com",
+      "published": "2026-12-04",
+      "topic": "환경",
+      "headlineType": "비교형",
+      "metric": "저장",
+      "reason": "태평양 거대 쓰레기섬이 텍사스 두 배(프랑스 세 배) 크기로 커졌다는 압도적 비교 수치 하나로 승부되는 카드다. 1.8조 개 조각·10만 톤이라는 구체적 숫자와 '수프 속 후추 조각'이라는 NOAA의 비유까지 있어, 환경에 관심 없던 사람도 저장해둘 만한 충격 정보다. 이틀째 후보에 올랐지만 아직 제작되지 않아 재추천한다.",
+      "status": "pending"
+    }
+  ]
+}
