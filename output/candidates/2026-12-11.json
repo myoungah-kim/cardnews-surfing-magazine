@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T11:32:56Z",
+  "candidates": [
+    {
+      "index": 1,
+      "title": "Baby Rides First Wave at Kelly Slater’s $70,000-a-Day Surf Ranch With Raimana Van Bastolaer in Shocking Video",
+      "url": "https://www.surfer.com/news/baby-first-wave-kelly-slater-surf-ranch-video",
+      "feed": "surfer.com",
+      "published": "2026-12-10",
+      "topic": "인물/셀럽",
+      "headlineType": "수치충격형",
+      "metric": "조회수",
+      "reason": "걷지도 못하는 아기가 켈리 슬레이터의 서프 랜치에서 첫 파도를 탄 영상으로, 하루 7만 달러라는 숫자와 '아기'라는 극단적 대비가 동시에 후킹이 된다. 매튜 맥커너히·패리스 힐튼·해리 왕자를 가르친 라이마나 반 바스톨래어의 과감한 코칭 방식까지 얽혀 웨이브파크에 관심 있는 한국 독자와 비서퍼의 공유를 노릴 수 있다.",
+      "status": "pending"
+    },
+    {
+      "index": 2,
+      "title": "Chilean Big-Wave Charger Survived Nazaré, Then AI Footage Stole Her Moment",
+      "url": "https://www.surfer.com/news/chilean-big-wave-surfer-nazare-viral-unauthorized-ai-footage",
+      "feed": "surfer.com",
+      "published": "2026-12-07",
+      "topic": "씬/담론",
+      "headlineType": "현실폭로형",
+      "metric": "댓글",
+      "reason": "23세 칠레 서퍼 도미니크 샤리에가 2024년 코뼈·갈비뼈 부상을 안긴 나자레를 끝내 타냈지만, 국제 매체가 AI 생성 영상에 그녀의 이름을 붙여 퍼뜨렸다. 노력의 순간이 가짜 영상에 가려진 현실폭로형 소재로, 한국 독자도 AI 가짜 콘텐츠 이슈에 공감해 댓글 논쟁을 유도하기 좋다.",
+      "status": "pending"
+    },
+    {
+      "index": 3,
+      "title": "2,215-Pound Great White Magnus Shatters Atlantic Tagging Record (Video)",
+      "url": "https://www.surfer.com/news/great-white-shark-magnus-largest-ever",
+      "feed": "surfer.com",
+      "published": "2026-12-09",
+      "topic": "해양생물",
+      "headlineType": "수치충격형",
+      "metric": "조회수",
+      "reason": "OCEARCH가 12월 5일 노스캐롤라이나 앞바다에서 태그를 단 길이 약 4.8m, 추정 무게 약 1톤(2,215파운드)의 백상아리 마그누스가 대서양 수컷 기록을 60cm 넘게 경신했다. 크기·나이(35~45세) 수치가 분명하고 비서퍼도 반응하는 스펙터클 소재라 조회수용으로 적합하다.",
+      "status": "pending"
+    },
+    {
+      "index": 4,
+      "title": "Why your old wetsuit doesn't keep you warm anymore",
+      "url": "https://www.surfertoday.com/surfing/why-old-wetsuits-lose-warmth",
+      "feed": "surfertoday.com",
+      "published": "2026-12-10",
+      "topic": "기어/어워드",
+      "headlineType": "공감형",
+      "metric": "저장",
+      "reason": "겉보기엔 멀쩡한데 겨울만 되면 예전보다 추운 오래된 웨트수트의 이유를 네오프렌 기포 구조와 연구 결과로 설명한다. 한국 겨울 서퍼 모두가 겪는 상황이라 직접 관련도가 높고, 교체 시점 체크 정보로 저장을 유도할 수 있다. 제품 나열형이 아닌 원리 설명형이라 하드컷 대상이 아니다.",
+      "status": "pending"
+    },
+    {
+      "index": 5,
+      "title": "Great Pacific Garbage Patch Explodes to Twice the Size of Texas",
+      "url": "https://www.surfer.com/news/great-pacific-garbage-patch-twice-texas",
+      "feed": "surfer.com",
+      "published": "2026-12-04",
+      "topic": "환경",
+      "headlineType": "수치충격형",
+      "metric": "저장",
+      "reason": "2026년 현재 태평양 쓰레기 지대가 텍사스의 2배(약 160만㎢)로 커졌고 떠다니는 플라스틱이 10만 톤, 1.8조 조각이라는 수치가 한눈에 충격을 준다. 2040년이면 연간 해양 유입 플라스틱이 2,900만 톤으로 거의 3배가 될 수 있다는 전망까지 있어 바다를 쓰는 한국 서퍼도 자기 일로 읽는다. 에버그린 정보성이라 저장 지표에 맞다.",
+      "status": "pending"
+    }
+  ]
+}
