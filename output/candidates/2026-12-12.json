@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12T11:50:32Z",
+  "candidates": [
+    {
+      "index": 1,
+      "title": "'It Was Literally Stalking Us': Shark Traps Teenage Girls on Floating Pontoon for 2 Hours in Australia (Video)",
+      "url": "https://www.surfer.com/news/australia-shark-traps-teenage-girls-video",
+      "feed": "surfer.com",
+      "published": "2026-12-11",
+      "topic": "해양생물 (경고/스펙터클)",
+      "headlineType": "경고",
+      "metric": "조회수",
+      "reason": "12월 10일 서호주 제럴턴 타운비치에서 10대 소녀 둘이 떠 있는 플랫폼 위에서 상어에게 2시간 동안 갇혔고, 탈출구는 물에 뛰어드는 것뿐이었다. 영상이 있고 '탈출구가 입수뿐'이라는 상황 자체가 후킹이며, 해양 안전 이슈라 한국 독자도 직접 공감한다.",
+      "status": "pending"
+    },
+    {
+      "index": 2,
+      "title": "Mexico's First Wave Pool Is Almost Here",
+      "url": "https://www.surfer.com/news/mexico-first-wave-pool-nearing-completion",
+      "feed": "surfer.com",
+      "published": "2026-12-11",
+      "topic": "안전/시설",
+      "headlineType": "결과암시",
+      "metric": "저장",
+      "reason": "멕시코 첫 웨이브풀 Cabo Real의 4에이커 풀에 물이 채워지고 테스트 단계에 들어갔다. 웨이브풀은 한국 서퍼의 직접 관심사이고 '곧 개장' 구조라 저장·공유 유도에 적합하다.",
+      "status": "pending"
+    },
+    {
+      "index": 3,
+      "title": "15-Foot Cyclone Kaani Waves Slam Maldives as Rare Twin Storms Straddle the Equator (Video)",
+      "url": "https://www.surfer.com/news/cyclone-kaani-15-foot-waves-maldives-video",
+      "feed": "surfer.com",
+      "published": "2026-12-11",
+      "topic": "파도/스펙터클",
+      "headlineType": "반전",
+      "metric": "조회수",
+      "reason": "서핑 천국 몰디브가 12월 11일 사이클론 Kaani로 15피트 파도에 강타당했다. 평온한 이미지와 재난 영상의 대비가 반전 훅이고, 몰디브는 한국 서퍼의 서프 트립 목적지라 직접 관련성이 높다. 적도를 사이에 둔 쌍둥이 폭풍이라는 희소성도 있다.",
+      "status": "pending"
+    },
+    {
+      "index": 4,
+      "title": "Kelly Slater Documentary Announced for 2027 Sundance Film Festival, Chronicling the Life and Legacy of Surfing's Greatest Ever",
+      "url": "https://www.surfer.com/news/kelly-slater-documentary-sundance",
+      "feed": "surfer.com",
+      "published": "2026-12-11",
+      "topic": "인물/셀럽",
+      "headlineType": "수치충격",
+      "metric": "팔로우",
+      "reason": "월드 타이틀 11회, CT 56승, 최연소·최고령 챔피언이라는 수치로 시작하는 켈리 슬레이터 다큐가 2027 선댄스 영화제에 공개된다. 서핑을 모르는 사람도 아는 이름이라 크로스오버 유입과 팔로우에 유리하다.",
+      "status": "pending"
+    },
+    {
+      "index": 5,
+      "title": "Baby Rides First Wave at Kelly Slater’s $70,000-a-Day Surf Ranch With Raimana Van Bastolaer in Shocking Video",
+      "url": "https://www.surfer.com/news/baby-first-wave-kelly-slater-surf-ranch-video",
+      "feed": "surfer.com",
+      "published": "2026-12-10",
+      "topic": "인물/셀럽",
+      "headlineType": "수치충격",
+      "metric": "댓글",
+      "reason": "걷지도 못하는 아기가 하루 7만 달러 서프 랜치에서 라이마나 반 바스톨라에르와 첫 파도를 탄 영상이다. 하루 7만 달러라는 수치와 아기라는 반전이 겹쳐 반응과 댓글을 끌기 좋다. 공유성이 높은 크로스오버 소재다.",
+      "status": "pending"
+    }
+  ]
+}
