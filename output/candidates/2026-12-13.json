@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T09:45:00Z",
+  "candidates": [
+    {
+      "index": 1,
+      "title": "'He's Coming Right for Us!': Large Shark Ambushes Couple in See-Through Kayak off Remote Aussie Island (Video)",
+      "url": "https://www.surfer.com/news/shark-circles-couple-see-through-kayak",
+      "feed": "surfer.com",
+      "published": "2026-12-13",
+      "topic": "해양생물 (경고/스펙터클)",
+      "headlineType": "경고",
+      "metric": "조회수",
+      "reason": "투명 카약 바닥 아래로 상어가 다가왔다 사라지고 다시 돌아오는 장면을 호주 서호주 샤크베이의 부부가 직접 찍었다. '그가 우리한테 곧장 온다!'는 비명과 영상 자체가 후킹이다. 원 영상은 2025년 12월 것이 재확산된 것이고 종 미확인이라는 점은 제작 시 명시해야 한다.",
+      "status": "pending"
+    },
+    {
+      "index": 2,
+      "title": "Kelly Slater Documentary Announced for 2027 Sundance Film Festival, Chronicling the Life and Legacy of Surfing's Greatest Ever",
+      "url": "https://www.surfer.com/news/kelly-slater-documentary-sundance",
+      "feed": "surfer.com",
+      "published": "2026-12-11",
+      "topic": "인물/셀럽",
+      "headlineType": "수치충격",
+      "metric": "팔로우",
+      "reason": "월드 타이틀 11회 등 수치로 압축되는 켈리 슬레이터 다큐가 2027 선댄스에서 공개된다. 서핑을 모르는 사람도 아는 이름이라 크로스오버 유입과 팔로우에 유리하다.",
+      "status": "pending"
+    },
+    {
+      "index": 3,
+      "title": "Iconic Molokai 2 Oahu Paddleboard Race Ends After Nearly 30 Years Amid Federal Copyright Lawsuit",
+      "url": "https://www.surfer.com/news/molokai-2-oahu-paddleboard-race-ends-copyright-lawsuit",
+      "feed": "surfer.com",
+      "published": "2026-12-08",
+      "topic": "씬/담론",
+      "headlineType": "현실폭로",
+      "metric": "댓글",
+      "reason": "30년 가까이 이어진 세계적 패들보드 대회가 영상 일부 사용을 둘러싼 연방 저작권 소송 때문에 문을 닫는다. 주최사가 소송 비용을 감당 못 했다는 점이 현실을 드러내고, 대회 운영과 콘텐츠 권리 논쟁은 댓글을 부른다.",
+      "status": "pending"
+    },
+    {
+      "index": 4,
+      "title": "Mexico's First Wave Pool Is Almost Here",
+      "url": "https://www.surfer.com/news/mexico-first-wave-pool-nearing-completion",
+      "feed": "surfer.com",
+      "published": "2026-12-11",
+      "topic": "씬/담론",
+      "headlineType": "결과암시",
+      "metric": "저장",
+      "reason": "멕시코 첫 웨이브풀 Cabo Real의 4에이커 풀에 물이 채워져 테스트 단계에 들어갔고 12월 말 회원 대상 개장 예정이다. 최대 7피트, 25초 라이드, 시간당 240개 파도 같은 수치가 있어 저장용 정보 카드로 적합하고 웨이브풀은 한국 서퍼의 직접 관심사다. 본문이 짧아 사실 밀도는 제작 시 원문 확인이 필요하다.",
+      "status": "pending"
+    },
+    {
+      "index": 5,
+      "title": "15-Foot Cyclone Kaani Waves Slam Maldives as Rare Twin Storms Straddle the Equator (Video)",
+      "url": "https://www.surfer.com/news/cyclone-kaani-15-foot-waves-maldives-video",
+      "feed": "surfer.com",
+      "published": "2026-12-11",
+      "topic": "파도/스펙터클",
+      "headlineType": "반전",
+      "metric": "조회수",
+      "reason": "서핑 트립 목적지로 유명한 몰디브가 사이클론 Kaani의 15피트 파도에 강타당했다. 휴양지 이미지와 재난 영상의 대비가 반전 훅이고 적도를 사이에 둔 쌍둥이 폭풍이라는 희소성도 있다.",
+      "status": "pending"
+    }
+  ]
+}
