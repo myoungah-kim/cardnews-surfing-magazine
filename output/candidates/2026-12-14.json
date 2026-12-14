@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T07:12:00+09:00",
+  "candidates": [
+    {
+      "index": 1,
+      "title": "Mexico's First Wave Pool Is Almost Here",
+      "url": "https://www.surfer.com/news/mexico-first-wave-pool-nearing-completion",
+      "feed": "surfer.com",
+      "published": "2026-12-11",
+      "topic": "씬/담론",
+      "headlineType": "수치충격",
+      "metric": "조회수",
+      "reason": "멕시코 첫 웨이브풀(Cabo Real)이 물을 채우고 12월 말 개장을 앞두고 있다. 시간당 최대 240개, 최대 7피트, 최대 25초 라이딩이라는 수치가 한 줄 훅이 되고, 한국 독자에게 가장 직접 관련 있는 웨이브풀 소재다.",
+      "status": "pending"
+    },
+    {
+      "index": 2,
+      "title": "Terrifying 'Underwater Tornado' Rip Current Erupts Off La Jolla Shores (Video)",
+      "url": "https://www.surfer.com/news/underwater-tornado-rip-current-lajolla-video",
+      "feed": "surfer.com",
+      "published": "2026-12-08",
+      "topic": "안전/시설",
+      "headlineType": "경고",
+      "metric": "저장",
+      "reason": "드론이 포착한 해저 토네이도 같은 소용돌이의 정체가 이안류라는 반전이 있다. NOAA 기준 해변 인명구조의 80% 이상이 이안류라는 사실로 저장용 안전 정보 카드가 된다.",
+      "status": "pending"
+    },
+    {
+      "index": 3,
+      "title": "Why your old wetsuit doesn't keep you warm anymore",
+      "url": "https://www.surfertoday.com/surfing/why-old-wetsuits-lose-warmth",
+      "feed": "surfertoday.com",
+      "published": "2026-12-10",
+      "topic": "기어/어워드",
+      "headlineType": "현실폭로",
+      "metric": "저장",
+      "reason": "겉보기엔 멀쩡한 오래된 웨트수트가 겨울에 유독 추운 이유를 네오프렌 노화로 설명한다. 한국 겨울 서핑 시즌과 맞물려 공감과 저장 반응이 기대된다. 제품 나열이 아니라 원리 설명이라 훅이 있다.",
+      "status": "pending"
+    },
+    {
+      "index": 4,
+      "title": "Baby Rides First Wave at Kelly Slater's $70,000-a-Day Surf Ranch With Raimana Van Bastolaer in Shocking Video",
+      "url": "https://www.surfer.com/news/baby-first-wave-kelly-slater-surf-ranch-video",
+      "feed": "surfer.com",
+      "published": "2026-12-10",
+      "topic": "인물/셀럽",
+      "headlineType": "반전",
+      "metric": "팔로우",
+      "reason": "걷지도 못하는 아기가 서프 랜치에서 파도를 탄다는 영상이다. 코치 라이마나가 맥코너히, 패리스 힐튼, 해리 왕자를 가르친 이력이 있어 비서퍼도 공유할 크로스오버 소재다. 하루 7만 달러라는 수치가 보조 훅이다.",
+      "status": "pending"
+    },
+    {
+      "index": 5,
+      "title": "2,215-Pound Great White Magnus Shatters Atlantic Tagging Record (Video)",
+      "url": "https://www.surfer.com/news/great-white-shark-magnus-largest-ever",
+      "feed": "surfer.com",
+      "published": "2026-12-09",
+      "topic": "해양생물",
+      "headlineType": "수치충격",
+      "metric": "조회수",
+      "reason": "약 4.8m, 추정 1톤에 가까운 백상아리 Magnus가 OCEARCH의 서대서양 수컷 최대 태깅 기록을 갱신했다. 이전 기록 Contender(약 750kg)와의 비교가 수치 훅이 되고, 상어 소재는 조회수 반응이 안정적이다.",
+      "status": "pending"
+    }
+  ]
+}
