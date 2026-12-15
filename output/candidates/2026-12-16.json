@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T07:12:00+09:00",
+  "candidates": [
+    {
+      "index": 1,
+      "title": "100-Foot Waves Possible? Massive XXL Swells Target Hawaii, California, and Nazaré This Week",
+      "url": "https://www.surfer.com/news/xxl-swell-forecast-pacific-atlantic-100-foot-waves-nazare-waimea-pipe",
+      "feed": "surfer.com",
+      "published": "2026-12-14",
+      "topic": "파도/스펙터클",
+      "headlineType": "질문",
+      "metric": "조회수",
+      "reason": "이번 주 태평양·대서양에 동시에 XXL 스웰이 몰려 Jaws·Waimea·Mavericks·Nazaré에서 라이딩이 가능하다는 예보입니다. '100피트 파도가 나올 수 있나'라는 질문형 훅에 Nathan Fletcher의 '허튼소리' 발언 같은 논쟁 포인트까지 있어 조회수에 적합합니다.",
+      "status": "pending"
+    },
+    {
+      "index": 2,
+      "title": "Mexico's First Wave Pool Is Almost Here",
+      "url": "https://www.surfer.com/news/mexico-first-wave-pool-nearing-completion",
+      "feed": "surfer.com",
+      "published": "2026-12-11",
+      "topic": "씬/담론",
+      "headlineType": "수치충격",
+      "metric": "저장",
+      "reason": "멕시코 첫 웨이브풀(Cabo Real)이 12월 말 개장을 앞두고 있고, 최대 7피트 파도·25초 라이딩·시간당 240개 파도라는 수치가 있습니다. 한국에도 웨이브파크가 있어 직접 관련성이 높고, 서프 트립 목적지로 저장하기 좋습니다.",
+      "status": "pending"
+    },
+    {
+      "index": 3,
+      "title": "Drunk Tourists Harass Endangered Hawaiian Monk Seal at Oahu Beach (Video)",
+      "url": "https://www.surfer.com/news/hawaiian-monk-seal-makaha-harassed-video",
+      "feed": "surfer.com",
+      "published": "2026-12-15",
+      "topic": "해양생물",
+      "headlineType": "경고",
+      "metric": "댓글",
+      "reason": "하와이 마카하 해변에서 관광객들이 멸종위기 하와이몽크물범에게 위험할 만큼 가까이 다가간 영상입니다. 50피트 거리 규정과 최대 2만 달러 벌금·징역 1년이라는 구체적 사실이 있어 경고형 헤드라인이 바로 나오고, 서퍼의 야생동물 에티켓 논쟁을 유도할 수 있습니다.",
+      "status": "pending"
+    },
+    {
+      "index": 4,
+      "title": "'Two-Story' Waves Slam Catalina Island as Rare Coastal Chaos Pummels Avalon Harbor (Video)",
+      "url": "https://www.surfer.com/news/catalina-island-big-waves-avalon-harbor-video",
+      "feed": "surfer.com",
+      "published": "2026-12-14",
+      "topic": "환경",
+      "headlineType": "수치충격",
+      "metric": "조회수",
+      "reason": "평소 잔잔한 휴양지 카탈리나 아발론 항구를 2층 높이 파도가 방파제를 넘어 덮친 영상입니다. '평온한 섬이 하루아침에 아수라장'이라는 대비와 엘니뇨 영향이라는 맥락이 있어 시선을 붙잡습니다.",
+      "status": "pending"
+    },
+    {
+      "index": 5,
+      "title": "SpaceX Rocket Dumps Fuel Above Hawaii and Ignites Enormous Blue Spiral in the Sky (Video)",
+      "url": "https://www.surfer.com/news/spacex-blue-spiral-hawaii-video",
+      "feed": "surfer.com",
+      "published": "2026-12-12",
+      "topic": "환경",
+      "headlineType": "반전",
+      "metric": "팔로우",
+      "reason": "오아후 노스쇼어 새벽 하늘에 뜬 푸른 소용돌이의 정체가 UFO가 아니라 SpaceX 팔콘9의 연료 방출이었다는 반전 소재입니다. 서퍼가 아니어도 공유할 만한 크로스오버 소재이고, 잔해가 바다로 떨어질 수 있다는 환경 질문까지 이어져 팔로워 유입용으로 적합합니다.",
+      "status": "pending"
+    }
+  ]
+}
