@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T07:12:00+09:00",
+  "candidates": [
+    {
+      "index": 1,
+      "title": "Monster Nazare Swell Could See 100-Foot Waves This Weekend",
+      "url": "https://www.surfer.com/news/monster-nazare-swell-100-foot-waves-this-weekend",
+      "feed": "surfer.com",
+      "published": "2026-12-16",
+      "topic": "파도/스펙터클",
+      "headlineType": "수치충격",
+      "metric": "조회수",
+      "reason": "Surf-Forecast 수석 예보관이 '차트 밖의 수치'(9m 북서 스웰, 주기 17초, 에너지 4만 kJ)라고 한 '거의 전례 없는' 스웰이 나자레를 향한다. 다만 베테랑 Cotty는 '크지만 예쁘진 않을 것'이라고 신중론을 편다는 반전 포인트가 있어 기대와 경계가 함께 있는 헤드라인이 나온다.",
+      "status": "pending"
+    },
+    {
+      "index": 2,
+      "title": "Kelly Slater Documentary Announced for 2027 Sundance Film Festival, Chronicling the Life and Legacy of Surfing's Greatest Ever",
+      "url": "https://www.surfer.com/news/kelly-slater-documentary-sundance",
+      "feed": "surfer.com",
+      "published": "2026-12-11",
+      "topic": "문화/무비",
+      "headlineType": "결과암시",
+      "metric": "팔로우",
+      "reason": "11회 월드챔피언 켈리 슬레이터의 다큐 'KELLY'가 2027 선댄스 월드 프리미어에 오른다. 서퍼가 아니어도 아는 이름이라 크로스오버 유입에 적합하고, 3년간의 밀착 영상과 '경쟁 이후의 삶'이라는 주제가 후킹이다.",
+      "status": "pending"
+    },
+    {
+      "index": 3,
+      "title": "Why your old wetsuit doesn't keep you warm anymore",
+      "url": "https://www.surfertoday.com/surfing/why-old-wetsuits-lose-warmth",
+      "feed": "surfertoday.com",
+      "published": "2026-12-10",
+      "topic": "기어/어워드",
+      "headlineType": "현실폭로",
+      "metric": "저장",
+      "reason": "솔기가 멀쩡해도 오래된 웻슈트는 보온력이 떨어진다는 현실을 짚는다. 한국 서퍼의 겨울 시즌과 직결되어 직접 관련성이 높고 체크리스트형 정보라 저장 유도에 적합하다. 발행 7일째라 가장 먼저 소진할 후보다.",
+      "status": "pending"
+    },
+    {
+      "index": 4,
+      "title": "18-Foot Great White Shark Cruises Off California's Legendary Rincon in Eerie Drone Footage (Video)",
+      "url": "https://www.surfer.com/news/great-white-shark-rincon-malibu-artist-video",
+      "feed": "surfer.com",
+      "published": "2026-12-15",
+      "topic": "해양생물",
+      "headlineType": "경고",
+      "metric": "조회수",
+      "reason": "올해 촬영한 것 중 가장 큰 5m대 백상아리가 서퍼의 성지 린콘 앞바다 800m 지점에서 드론에 잡혔다. 픽업트럭 길이라는 비유가 직관적이고, 같은 촬영자가 산타모니카 해안에서도 대형 개체를 찍었다는 사실이 경고 훅을 강화한다. 크기는 육안 추정치임을 캡션에 명시해야 한다.",
+      "status": "pending"
+    },
+    {
+      "index": 5,
+      "title": "Baby Rides First Wave at Kelly Slater's $70,000-a-Day Surf Ranch With Raimana Van Bastolaer in Shocking Video",
+      "url": "https://www.surfer.com/news/baby-first-wave-kelly-slater-surf-ranch-video",
+      "feed": "surfer.com",
+      "published": "2026-12-10",
+      "topic": "인물/셀럽",
+      "headlineType": "수치충격",
+      "metric": "댓글",
+      "reason": "걷지도 못하는 아기가 하루 최대 7만 달러 서프 랜치에서 첫 파도를 탄 영상이다. 맥코너히·패리스 힐튼을 가르친 라이마나 코치가 등장해 호기심과 안전 논쟁이 함께 붙어 댓글 유도에 적합하다. 일일 요금은 공식 확인된 수치가 아니라는 점을 유의한다.",
+      "status": "pending"
+    }
+  ]
+}
