@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T01:28:50Z",
+  "candidates": [
+    {
+      "index": 1,
+      "title": "Is Surfing Losing Its Place as an Olympic Sport?",
+      "url": "https://stabmag.com/news/is-surfing-losing-its-place-as-an-olympic-sport/",
+      "feed": "stabmag.com",
+      "published": "2026-12-16",
+      "topic": "씬/담론",
+      "headlineType": "경고",
+      "metric": "댓글",
+      "reason": "IOC가 공개한 브리즈번 2032 잠정 종목 38개에 서핑이 빠졌고, 골프·하키·BMX 등 17개 후보와 남은 9자리를 놓고 경쟁해야 한다. 올림픽 서핑은 한국 서퍼에게도 익숙한 화제라 논쟁이 붙기 쉽다. 'LA 2028은 확정, 2032는 불투명'이라는 경고형 헤드라인이 바로 나온다.",
+      "status": "pending"
+    },
+    {
+      "index": 2,
+      "title": "Kelly Slater Documentary Announced for 2027 Sundance Film Festival, Chronicling the Life and Legacy of Surfing's Greatest Ever",
+      "url": "https://www.surfer.com/news/kelly-slater-documentary-sundance",
+      "feed": "surfer.com",
+      "published": "2026-12-11",
+      "topic": "인물/셀럽",
+      "headlineType": "결과암시",
+      "metric": "팔로우",
+      "reason": "11회 월드 챔피언 켈리 슬레이터의 다큐 'KELLY'가 2027 선댄스 월드 프리미어로 확정됐다. 비서퍼도 아는 이름과 선댄스라는 크로스오버 훅이 있어 신규 팔로우 유입에 적합하다. 3년간의 밀착 촬영과 은퇴 후 삶이라는 사실이 충분해 '결과암시/선언형' 헤드라인이 가능하다.",
+      "status": "pending"
+    },
+    {
+      "index": 3,
+      "title": "1,600-Foot Invisible Waves Roar Beneath the Ocean’s Surface (Video)",
+      "url": "https://www.surfer.com/news/internal-waves-luzon-strait-video",
+      "feed": "surfer.com",
+      "published": "2026-12-15",
+      "topic": "파도/스펙터클",
+      "headlineType": "수치충격",
+      "metric": "조회수",
+      "reason": "루손 해협 바닷속에는 엠파이어 스테이트 빌딩보다 높은 약 490m(1,600피트) 내부파가 매일 생긴다는 수치가 핵심 훅이다. 배 위에서는 보이지 않는다는 반전도 있어 비서퍼에게도 공유되기 쉬운 크로스오버 소재다. 한국 독자와 직접 관련은 약하지만 과학 해설이 붙어 사실 밀도는 충분하다.",
+      "status": "pending"
+    },
+    {
+      "index": 4,
+      "title": "Sneaker Wave Mauls Tourists at Iceland’s ‘Most Dangerous Beach in the World’ (Video)",
+      "url": "https://www.surfer.com/news/sneaker-wave-reynisfjara-iceland-video",
+      "feed": "surfer.com",
+      "published": "2026-12-18",
+      "topic": "안전/시설",
+      "headlineType": "경고",
+      "metric": "저장",
+      "reason": "아이슬란드 레이니스피아라 해변에서 갑작스러운 스니커 웨이브가 관광객 두 명을 덮친 영상이다. 해변 안전 수칙이라는 저장형 정보가 붙고, 한국 바다에도 적용되는 경고라 유사 관련성이 높다. 2021년 사망 사례 등 맥락이 본문에 있다.",
+      "status": "pending"
+    },
+    {
+      "index": 5,
+      "title": "Mexico's First Wave Pool Is Almost Here",
+      "url": "https://www.surfer.com/news/mexico-first-wave-pool-nearing-completion",
+      "feed": "surfer.com",
+      "published": "2026-12-11",
+      "topic": "안전/시설",
+      "headlineType": "결과암시",
+      "metric": "조회수",
+      "reason": "카보 리얼의 4에이커 웨이브 풀이 물을 채우고 12월 말 첫 회원 오픈을 앞두고 있다. 최대 2.1m 파도, 25초 라이드, 시간당 240개라는 수치가 있고 웨이브풀은 한국 독자에게 직접 관련된 주제다. 이전 후보에 올랐지만 제작되지 않았고 오픈 시점이 임박해 후킹이 아직 살아 있다.",
+      "status": "pending"
+    }
+  ]
+}
