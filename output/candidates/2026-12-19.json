@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T01:40:00Z",
+  "candidates": [
+    {
+      "index": 1,
+      "title": "Is Surfing Losing Its Place as an Olympic Sport?",
+      "url": "https://stabmag.com/news/is-surfing-losing-its-place-as-an-olympic-sport/",
+      "feed": "stabmag.com",
+      "published": "2026-12-16",
+      "topic": "씬/담론",
+      "headlineType": "경고",
+      "metric": "댓글",
+      "reason": "IOC가 공개한 브리즈번 2032 잠정 종목 38개에 서핑이 빠졌고, 기존 종목 9개·후보 종목 8개와 남은 9자리를 놓고 경쟁해야 한다. LA 2028은 확정이지만 2032는 불투명하다는 경고형 헤드라인이 바로 나온다. 올림픽 서핑은 한국 서퍼에게도 익숙한 화제라 댓글 논쟁이 붙기 쉽다.",
+      "status": "pending"
+    },
+    {
+      "index": 2,
+      "title": "Shark Blasts 64-Year-Old Surfer Off His Board in Australia as He Fights Off Predator With Bare Hands (Video)",
+      "url": "https://www.surfer.com/news/shark-attack-surfer-western-australia-bites-board-video",
+      "feed": "surfer.com",
+      "published": "2026-12-18",
+      "topic": "해양생물 (경고/스펙터클)",
+      "headlineType": "현실폭로",
+      "metric": "조회수",
+      "reason": "12월 18일 서호주 마거릿 리버 근처 기타 서핑 포인트에서 64세 서퍼 키스 멍검이 상어에 보드째 들이받혀 물에 떨어졌고 맨손으로 상어를 밀어냈다. 보드의 이빨 자국이 다리에서 불과 몇 cm 거리였다는 증언과 올해 호주 상어 사망 6건이라는 맥락이 있어 조회수형 소재다. 상어는 한국 서퍼에게도 공감도가 높은 경고 소재다.",
+      "status": "pending"
+    },
+    {
+      "index": 3,
+      "title": "Chris Hemsworth Trades Thor's Hammer for Palm Springs Barrels Before 'Avengers: Doomsday' Red Carpet (Video)",
+      "url": "https://www.surfer.com/news/chris-hemsworth-surfing-avengers-doomsday-premiere-video",
+      "feed": "surfer.com",
+      "published": "2026-12-18",
+      "topic": "인물/셀럽",
+      "headlineType": "반전",
+      "metric": "팔로우",
+      "reason": "토르 배우 크리스 헴스워스가 어벤져스: 둠스데이 월드 프리미어 직전 팜스프링스 웨이브풀에서 아들들과 서핑했다는 영상 기사다. 비서퍼도 아는 마블 스타와 웨이브풀이라는 크로스오버 훅이 있어 신규 팔로우 유입에 적합하다. 레드카펫과 파도의 대비로 반전형 헤드라인이 나온다.",
+      "status": "pending"
+    },
+    {
+      "index": 4,
+      "title": "Sneaker Wave Mauls Tourists at Iceland's 'Most Dangerous Beach in the World' (Video)",
+      "url": "https://www.surfer.com/news/sneaker-wave-reynisfjara-iceland-video",
+      "feed": "surfer.com",
+      "published": "2026-12-18",
+      "topic": "안전/시설",
+      "headlineType": "경고",
+      "metric": "저장",
+      "reason": "아이슬란드 레이니스피아라 해변에서 갑작스러운 스니커 웨이브가 관광객 두 명을 덮친 영상이다. 해변 안전 수칙이라는 저장형 정보가 붙고 한국 바다에도 적용되는 경고라 유사 관련성이 높다. '파도를 등지지 말라'류의 경고형 헤드라인이 바로 나온다.",
+      "status": "pending"
+    },
+    {
+      "index": 5,
+      "title": "40-Foot North Shore Swell Hammers Hawaii as Barron Mamiya Calls It the 'Biggest Wave I've Ever Seen' (Video)",
+      "url": "https://www.surfer.com/news/40-foot-north-shore-swell-hawaii-video",
+      "feed": "surfer.com",
+      "published": "2026-12-17",
+      "topic": "파도/스펙터클",
+      "headlineType": "수치충격",
+      "metric": "조회수",
+      "reason": "오하우 노스쇼어에 40피트(약 12m)에 육박하는 스웰이 들이닥쳤고, 파이프라인 스페셜리스트 배런 마미야가 '평생 본 가장 큰 파도'라고 밝혔다. 며칠 전 와이메아가 10년 만의 최대 스웰이라 불린 데 이어 에디 아이카우 대회가 또 열리지 않았다는 맥락이 있다. 수치와 인용문이 분명해 조회수형 헤드라인이 가능하다.",
+      "status": "pending"
+    }
+  ]
+}
