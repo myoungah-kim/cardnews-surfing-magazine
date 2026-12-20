@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T00:53:50Z",
+  "candidates": [
+    {
+      "index": 1,
+      "title": "Brazil's Gabriel Medina Wins 4th World Title In Gritty Pipeline Performance",
+      "url": "https://www.surfer.com/news/brazil-gabriel-medina-wins-4th-world-title-pipeline",
+      "feed": "surfer.com",
+      "published": "2026-12-19",
+      "topic": "인물/셀럽",
+      "headlineType": "선언",
+      "metric": "조회수",
+      "reason": "시즌 마지막 날 파이프라인에서 단 한 번의 히트만 넘기면 되는 상황에서 메디나가 마크 리처즈와 어깨를 나란히 하는 4번째 월드 타이틀을 확정했다. '4번째 왕관' 같은 선언형 헤드라인이 바로 나오고, 시즌 최대 뉴스라 조회수 지표에 맞다. 한국 독자에게도 익숙한 슈퍼스타라 유사 관련성이 높고 사실 밀도도 충분하다.",
+      "status": "pending"
+    },
+    {
+      "index": 2,
+      "title": "Chris Hemsworth Trades Thor's Hammer for Palm Springs Barrels Before 'Avengers: Doomsday' Red Carpet (Video)",
+      "url": "https://www.surfer.com/news/chris-hemsworth-surfing-avengers-doomsday-premiere-video",
+      "feed": "surfer.com",
+      "published": "2026-12-18",
+      "topic": "인물/셀럽",
+      "headlineType": "반전",
+      "metric": "팔로우",
+      "reason": "토르 배우가 어벤져스 시사회 직전 아이들과 웨이브풀에서 서핑했다는 반전 구도가 한 줄로 나온다. 비서퍼도 검색·공유할 크로스오버 소재라 팔로워 유입용으로 적합하다. 영상 기반이라 사실은 짧지만 장소·행사·인용문이 있어 브리핑은 가능하다.",
+      "status": "pending"
+    },
+    {
+      "index": 3,
+      "title": "Battle of the Big Waves: What's Heavier, Jaws, Maverick's or Waimea? (Photos)",
+      "url": "https://www.surfer.com/news/battle-big-waves-jaws-mavericks-or-waimea-photos",
+      "feed": "surfer.com",
+      "published": "2026-12-18",
+      "topic": "파도/스펙터클",
+      "headlineType": "비교",
+      "metric": "댓글",
+      "reason": "엘니뇨 겨울에 잭스·마브릭스·와이메아 세 빅웨이브 스팟을 맞붙이는 비교형 소재다. 서퍼라면 어디가 더 무거운지 의견을 달고 싶어지는 구조라 댓글 유도에 적합하다. 스팟 랭킹 담론은 한국 서퍼에게도 대입 가능한 유사 관련 소재다.",
+      "status": "pending"
+    },
+    {
+      "index": 4,
+      "title": "Sneaker Wave Mauls Tourists at Iceland's 'Most Dangerous Beach in the World' (Video)",
+      "url": "https://www.surfer.com/news/sneaker-wave-reynisfjara-iceland-video",
+      "feed": "surfer.com",
+      "published": "2026-12-18",
+      "topic": "안전/시설",
+      "headlineType": "경고",
+      "metric": "저장",
+      "reason": "아이슬란드 레이니스피아라 해변에서 갑자기 밀려온 너울에 관광객이 휩쓸린 영상으로, 해변 안전 수칙을 상기시키는 경고형 헤드라인이 나온다. 서프 트립·해외여행 목적지로 한국 독자와도 연결되고, 비서퍼에게도 공유될 만하다. 안전 수칙 성격이라 저장 지표에 맞다.",
+      "status": "pending"
+    },
+    {
+      "index": 5,
+      "title": "1,600-Foot Invisible Waves Roar Beneath the Ocean's Surface (Video)",
+      "url": "https://www.surfer.com/news/internal-waves-luzon-strait-video",
+      "feed": "surfer.com",
+      "published": "2026-12-15",
+      "topic": "파도/스펙터클",
+      "headlineType": "수치충격",
+      "metric": "조회수",
+      "reason": "루손 해협 바닷속에서 높이 약 1,600피트(엠파이어 스테이트 빌딩보다 높음)의 내부파가 매일 부서진다는 수치충격형 소재다. 배 위에서는 보이지도 않는다는 반전 요소가 있어 비서퍼에게도 호기심을 준다. 대만과 필리핀 사이 해협이라 한국 독자에게도 거리감이 적다.",
+      "status": "pending"
+    }
+  ]
+}
