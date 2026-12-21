@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T07:12:00+09:00",
+  "candidates": [
+    {
+      "index": 1,
+      "title": "Brazil's Gabriel Medina Wins 4th World Title In Gritty Pipeline Performance",
+      "url": "https://www.surfer.com/news/brazil-gabriel-medina-wins-4th-world-title-pipeline",
+      "feed": "surfer.com",
+      "published": "2026-12-19",
+      "topic": "인물/셀럽",
+      "headlineType": "선언",
+      "metric": "댓글",
+      "reason": "시즌 마지막 날 파이프라인에서 단 한 번의 히트만 넘기면 되는 상황에서 메디나가 마크 리처즈와 같은 4번째 월드 타이틀을 확정했다. '4번째 왕관' 같은 선언형 헤드라인이 바로 나오고, 한국 독자에게도 익숙한 슈퍼스타라 GOAT 논쟁 댓글을 끌어내기 좋다.",
+      "status": "pending"
+    },
+    {
+      "index": 2,
+      "title": "Shark Blasts 64-Year-Old Surfer Off His Board in Australia as He Fights Off Predator With Bare Hands (Video)",
+      "url": "https://www.surfer.com/news/shark-attack-surfer-western-australia-bites-board-video",
+      "feed": "surfer.com",
+      "published": "2026-12-18",
+      "topic": "해양생물 (경고/스펙터클)",
+      "headlineType": "반전",
+      "metric": "조회수",
+      "reason": "마거릿 리버 인근 서프 스팟에서 상어가 보드를 들이받았는데, 64세 서퍼가 맨손으로 밀어내 긁힌 데 하나 없이 빠져나왔다. 보드의 이빨 자국과 대비되는 '무사' 반전이 한 줄로 나오고, 시간·장소·인용문이 모두 있어 사실 밀도가 높다.",
+      "status": "pending"
+    },
+    {
+      "index": 3,
+      "title": "Chris Hemsworth Trades Thor's Hammer for Palm Springs Barrels Before 'Avengers: Doomsday' Red Carpet (Video)",
+      "url": "https://www.surfer.com/news/chris-hemsworth-surfing-avengers-doomsday-premiere-video",
+      "feed": "surfer.com",
+      "published": "2026-12-18",
+      "topic": "인물/셀럽",
+      "headlineType": "반전",
+      "metric": "팔로우",
+      "reason": "토르 배우가 어벤져스 월드 프리미어 직전 아들들과 웨이브풀에서 서핑했다는 반전 구도가 바로 나온다. 비서퍼도 검색·공유할 크로스오버 소재라 팔로워 유입용으로 쓰기 좋다.",
+      "status": "pending"
+    },
+    {
+      "index": 4,
+      "title": "Sneaker Wave Mauls Tourists at Iceland's 'Most Dangerous Beach in the World' (Video)",
+      "url": "https://www.surfer.com/news/sneaker-wave-reynisfjara-iceland-video",
+      "feed": "surfer.com",
+      "published": "2026-12-18",
+      "topic": "안전/시설",
+      "headlineType": "경고",
+      "metric": "저장",
+      "reason": "아이슬란드 레이니스피아라 해변에서 갑자기 밀려든 너울에 관광객이 휩쓸릴 뻔한 영상이다. 해변·바다 안전 수칙으로 이어져 저장 지표에 맞고, 서프 트립 목적지로도 거론되는 곳이라 한국 독자도 대입할 수 있다.",
+      "status": "pending"
+    },
+    {
+      "index": 5,
+      "title": "'Craziest Wave on Earth': 360-Degree Ocean Vortex Implodes as Surfers Attempt the Impossible (Video)",
+      "url": "https://www.surfer.com/news/craziest-wave-earth-360-vortex-video",
+      "feed": "surfer.com",
+      "published": "2026-12-21",
+      "topic": "파도/스펙터클",
+      "headlineType": "질문",
+      "metric": "조회수",
+      "reason": "서호주 외딴 해안에서 사방으로 부서지는 360도 소용돌이 파도 '더 씽'을 처음 발견한 팀이 이번엔 직접 타보려 돌아왔다. '이 파도를 탈 수 있을까?'라는 질문형 헤드라인이 나오고 비주얼이 강해 조회수에 맞다. 본문이 짧아 사실 밀도는 제작 단계에서 원문 확인이 필요하다.",
+      "status": "pending"
+    }
+  ]
+}
