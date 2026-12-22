@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T03:18:32Z",
+  "candidates": [
+    {
+      "index": 1,
+      "title": "480 Tubes An Hour? Wavegarden's New Uruguay Wave Pool Can Do It",
+      "url": "https://www.surfer.com/news/480-tubes-an-hour-wavegarden-new-uruguay-wave-pool",
+      "feed": "surfer.com",
+      "published": "2026-12-21",
+      "topic": "안전/시설",
+      "headlineType": "수치충격",
+      "metric": "저장",
+      "reason": "우루과이에 새로 선보인 웨이브가든 시설은 53종 파도를 만들고, 그중 배럴 세팅이 18개이며 시간당 최대 480개의 배럴을 낼 수 있다. 한국에도 웨이브파크가 있어 직접 관련성이 높고, 모래 해변형 설계까지 담겨 '가보고 싶은 곳'으로 저장을 유도하기 좋다. 수치는 웨이브가든 발표 기준이다.",
+      "status": "pending"
+    },
+    {
+      "index": 2,
+      "title": "Brazil's Gabriel Medina Wins 4th World Title In Gritty Pipeline Performance",
+      "url": "https://www.surfer.com/news/brazil-gabriel-medina-wins-4th-world-title-pipeline",
+      "feed": "surfer.com",
+      "published": "2026-12-19",
+      "topic": "인물/셀럽",
+      "headlineType": "선언",
+      "metric": "댓글",
+      "reason": "메디나가 파이프라인에서 통산 네 번째 월드 타이틀을 확정했다. 익숙한 슈퍼스타의 기록이라 '4번째 왕관' 선언형 헤드라인이 바로 나오고 역대 최고 논쟁 댓글을 끌어낼 수 있다.",
+      "status": "pending"
+    },
+    {
+      "index": 3,
+      "title": "Man Builds Shark-Shooting Drone to Combat Australia's Shark Attack Problem, but His Lawyer Has Other Ideas (Video)",
+      "url": "https://www.surfer.com/news/shark-shooting-drone-australia-alex-apollonov-video",
+      "feed": "surfer.com",
+      "published": "2026-12-21",
+      "topic": "해양생물 (경고/스펙터클)",
+      "headlineType": "반전",
+      "metric": "댓글",
+      "reason": "호주 유튜버가 상어를 쫓겠다며 드론에 페인트볼 총을 달았다가 변호사의 경고에 접었다는 반전 구도다. 올해 호주 상어 사고 26건·사망 6건(잠정치)이라는 배경이 있어 찬반 댓글이 붙기 좋다. 상어에게 실제로 쏜 것은 아니므로 제작 시 이 점을 분명히 해야 한다.",
+      "status": "pending"
+    },
+    {
+      "index": 4,
+      "title": "Nic von Rupp’s Monster Nazaré Wave Packs Energy of 26 Pounds of TNT (Video)",
+      "url": "https://www.surfer.com/news/nazare-nic-von-rupp-swell-video",
+      "feed": "surfer.com",
+      "published": "2026-12-21",
+      "topic": "파도/스펙터클",
+      "headlineType": "수치충격",
+      "metric": "조회수",
+      "reason": "폭풍 다이앤이 만든 나자레 스웰의 에너지 50,000kJ를 TNT 약 12kg(26파운드)에 빗댄 수치가 강한 훅이다. 마을 해변까지 물이 넘친 장면도 있어 조회수에 맞다. 이 수치는 파도 하나의 충격력이 아닌 스웰 에너지 지수라 헤드라인에서 구분해야 한다.",
+      "status": "pending"
+    },
+    {
+      "index": 5,
+      "title": "\"Where Are The Girls?\" The Question That Fueled Annie Reickert",
+      "url": "https://www.surfer.com/news/where-are-the-girls-the-question-that-fueled-annie-reickert",
+      "feed": "surfer.com",
+      "published": "2026-12-21",
+      "topic": "인물/셀럽",
+      "headlineType": "질문",
+      "metric": "팔로우",
+      "reason": "8살에 에디 아이카우 대회를 보며 '여자들은 어디 있지?'라고 물었던 애니 라이커트가 25세에 두 번째 출전을 앞두고 있다. 질문형·공감형 훅이 선명하고 인터뷰 인용이 풍부해 서핑을 잘 모르는 독자에게도 닿는다.",
+      "status": "pending"
+    }
+  ]
+}
