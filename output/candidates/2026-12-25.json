@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T02:30:33Z",
+  "candidates": [
+    {
+      "index": 1,
+      "title": "480 Tubes An Hour? Wavegarden's New Uruguay Wave Pool Can Do It",
+      "url": "https://www.surfer.com/news/480-tubes-an-hour-wavegarden-new-uruguay-wave-pool",
+      "feed": "surfer.com",
+      "published": "2026-12-21",
+      "topic": "안전/시설",
+      "headlineType": "수치충격",
+      "metric": "저장",
+      "reason": "우루과이의 새 웨이브가든 시설은 시간당 최대 480개의 배럴을 만들 수 있고, 콘크리트 벽 대신 모래 해변을 둘렀다. 한국에도 웨이브파크가 있어 직접 관련성이 높고 숫자가 바로 훅이 된다. 수치는 웨이브가든 발표 기준이다.",
+      "status": "pending"
+    },
+    {
+      "index": 2,
+      "title": "After the Fall: Jacob Turner’s Viral Maverick's Wipeout and Big-Wave Surfing’s Concussion Shift",
+      "url": "https://www.surfer.com/news/jacob-turner-mavericks-wipeout-jay-moriarity-healing-brainwaves-concussions",
+      "feed": "surfer.com",
+      "published": "2026-12-22",
+      "topic": "안전/시설",
+      "headlineType": "경고",
+      "metric": "저장",
+      "reason": "19살 제이컵 터너는 매버릭스에서 거꾸로 떨어진 직후엔 괜찮다고 느꼈지만, 약 두 시간 뒤 아드레날린이 가라앉자 두통과 통증이 몰려왔다. '괜찮다는 느낌을 믿지 말라'는 경고형 훅이 나오고 머리 부상은 일반 서퍼에게도 해당한다. 고압산소 치료의 효과는 단정하지 않아야 한다.",
+      "status": "pending"
+    },
+    {
+      "index": 3,
+      "title": "Dane Reynolds Has No Backup Plan",
+      "url": "https://stabmag.com/breaking/dane-reynolds-has-no-backup-plan/",
+      "feed": "stabmag.com",
+      "published": "2026-12-24",
+      "topic": "인물/셀럽",
+      "headlineType": "공감",
+      "metric": "댓글",
+      "reason": "41살의 데인 레이놀즈가 혼잡한 라인업과 SNS에 지치면서도 서핑만큼 기쁨을 주는 것을 아직 못 찾았다고 털어놨다. '서핑 말고는 대안이 없다'는 공감형 훅이 나오고, 서퍼라면 자기 이야기를 댓글로 달기 좋다. 영상 소개 기사지만 직접 인용문이 충분하다.",
+      "status": "pending"
+    },
+    {
+      "index": 4,
+      "title": "Brazil's Gabriel Medina Wins 4th World Title In Gritty Pipeline Performance",
+      "url": "https://www.surfer.com/news/brazil-gabriel-medina-wins-4th-world-title-pipeline",
+      "feed": "surfer.com",
+      "published": "2026-12-19",
+      "topic": "인물/셀럽",
+      "headlineType": "선언",
+      "metric": "댓글",
+      "reason": "가브리엘 메디나가 파이프라인에서 통산 네 번째 월드 타이틀을 확정해 마크 리처즈와 타이를 이뤘다. 부상으로 2025년을 쉰 뒤 복귀한 시즌의 우승이라 서사가 뚜렷하고 역대 최고 서퍼 논쟁으로 댓글을 기대할 수 있다. 발행 6일째라 서둘러야 한다.",
+      "status": "pending"
+    },
+    {
+      "index": 5,
+      "title": "Chris Hemsworth Trades Thor’s Hammer for Palm Springs Barrels Before ‘Avengers: Doomsday’ Red Carpet (Video)",
+      "url": "https://www.surfer.com/news/chris-hemsworth-surfing-avengers-doomsday-premiere-video",
+      "feed": "surfer.com",
+      "published": "2026-12-18",
+      "topic": "인물/셀럽",
+      "headlineType": "반전",
+      "metric": "조회수",
+      "reason": "크리스 헴스워스가 '어벤져스: 둠스데이' 월드 프리미어 직전에 아들들과 웨이브풀에서 서핑했다. '레드카펫보다 서핑 먼저'라는 반전형 훅이 있고 비서퍼를 끌어올 크로스오버 소재다. 오늘(12-25)이 나이 상한 7일째라 오늘 안에 선택해야 한다.",
+      "status": "pending"
+    }
+  ]
+}
