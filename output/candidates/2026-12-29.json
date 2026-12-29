@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T04:12:43+00:00",
+  "candidates": [
+    {
+      "index": 1,
+      "title": "'Very Disappointed': World Surf League Axes Lower Trestles From 2027 Tour After El Niño Erosion",
+      "url": "https://www.surfer.com/news/wsl-lower-trestles-2027-el-nino",
+      "feed": "surfer.com",
+      "published": "2026-12-28",
+      "topic": "씬/담론",
+      "headlineType": "반전",
+      "metric": "댓글",
+      "reason": "WSL이 세계적인 명소 로어 트레슬스를 2027년 챔피언십 투어에서 뺐고, 엘니뇨로 대회 인프라를 보장하기 어렵다는 것이 이유입니다. 2028 LA 올림픽 서핑 개최지로 예정된 곳이라 '올림픽은 괜찮나'라는 반전 훅과 댓글거리가 생깁니다.",
+      "status": "pending"
+    },
+    {
+      "index": 2,
+      "title": "Gabriel Medina and Molly Picklum win 2026 WSL world titles",
+      "url": "https://www.surfertoday.com/surfing/molly-picklum-gabriel-medina-crowned-2026-wsl-champions",
+      "feed": "surfertoday.com",
+      "published": "2026-12-22",
+      "topic": "인물/셀럽",
+      "headlineType": "선언",
+      "metric": "팔로우",
+      "reason": "몰리 피클럼은 파이프라인에서 월드 챔피언에 오른 첫 여성이 됐고, 가브리엘 메디나는 시즌 전체를 쉰 부상 뒤 통산 네 번째 타이틀을 차지했습니다. 시즌 최종 결과라 팔로우 유도에 맞고 결승 상대와 본인 발언까지 사실이 충분합니다.",
+      "status": "pending"
+    },
+    {
+      "index": 3,
+      "title": "After the Fall: Jacob Turner’s Viral Maverick's Wipeout and Big-Wave Surfing’s Concussion Shift",
+      "url": "https://www.surfer.com/news/jacob-turner-mavericks-wipeout-jay-moriarity-healing-brainwaves-concussions",
+      "feed": "surfer.com",
+      "published": "2026-12-22",
+      "topic": "안전/시설",
+      "headlineType": "경고",
+      "metric": "저장",
+      "reason": "19살 제이컵 터너는 매버릭스에서 거꾸로 떨어진 직후엔 괜찮다고 느꼈지만 약 두 시간 뒤 아드레날린이 가라앉자 두통과 통증이 몰려왔습니다. '괜찮다는 느낌을 믿지 말라'는 경고형 훅은 일반 서퍼에게도 해당합니다.",
+      "status": "pending"
+    },
+    {
+      "index": 4,
+      "title": "Where Surfers Will Travel in 2027: Emerging Hotspots, Off‑Grid Escapes and Sten Do Surf Trips",
+      "url": "https://www.surfer.com/culture/best-surf-travel-2027",
+      "feed": "surfer.com",
+      "published": "2026-12-27",
+      "topic": "씬/담론",
+      "headlineType": "리스트",
+      "metric": "저장",
+      "reason": "운동 여행, 디지털 디톡스, 환율 따져 가기, 붐비는 곳 피하기 등 2027년 서프 트립 흐름을 발리·스리랑카·필리핀 같은 목적지와 함께 정리했습니다. 서프 트립은 한국 서퍼에게 직접 관련이 있고 연말연초에 저장해 두기 좋습니다.",
+      "status": "pending"
+    },
+    {
+      "index": 5,
+      "title": "Hammerhead Shark Thrashes Violently as Scuba Diver Risks His Life in Incredible Underwater Rescue Caught on Camera",
+      "url": "https://www.surfer.com/news/hammerhead-shark-rescue-scuba-diver-video",
+      "feed": "surfer.com",
+      "published": "2026-12-22",
+      "topic": "해양생물",
+      "headlineType": "반전",
+      "metric": "조회수",
+      "reason": "코스타리카 코코스섬 근처에서 다이버가 낚싯바늘과 긴 줄이 걸려 몸부림치는 귀상어를 풀어 주려고 곁에 붙었습니다. 피해야 할 상어를 사람이 구한다는 반전 훅이라 비서퍼에게도 퍼지기 좋습니다.",
+      "status": "pending"
+    }
+  ]
+}
