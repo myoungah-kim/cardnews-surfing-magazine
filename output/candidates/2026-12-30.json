@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30T02:40:43+00:00",
+  "candidates": [
+    {
+      "index": 1,
+      "title": "How to keep surfing with bad knees",
+      "url": "https://www.surfertoday.com/surfing/how-to-keep-surfing-with-bad-knees",
+      "feed": "surfertoday.com",
+      "published": "2026-12-29",
+      "topic": "안전/시설",
+      "headlineType": "공감",
+      "metric": "저장",
+      "reason": "무릎이 아픈 서퍼가 계속 타려면 무엇을 확인해야 하는지 부상 유형, 재활, 복귀 시점까지 정리한 글입니다. 무릎 부상은 주로 뒷다리에 몰린다는 수치가 있어 '서핑하다 뒷무릎 아픈 사람'이라는 공감 훅이 바로 나옵니다.",
+      "status": "pending"
+    },
+    {
+      "index": 2,
+      "title": "'Very Disappointed': World Surf League Axes Lower Trestles From 2027 Tour After El Niño Erosion",
+      "url": "https://www.surfer.com/news/wsl-lower-trestles-2027-el-nino",
+      "feed": "surfer.com",
+      "published": "2026-12-28",
+      "topic": "씬/담론",
+      "headlineType": "반전",
+      "metric": "댓글",
+      "reason": "WSL이 엘니뇨 영향으로 대회 인프라를 보장하기 어렵다며 로어 트레슬스를 2027년 챔피언십 투어에서 뺐습니다. 2028 LA 올림픽 서핑 개최 예정지라 '올림픽은 괜찮나'라는 댓글거리가 생깁니다. 조직위는 준비가 계획대로라고 밝혔습니다.",
+      "status": "pending"
+    },
+    {
+      "index": 3,
+      "title": "Jamie O'Brien Tows Into 50-Foot Waves on Oahu's Outer Reefs Riding a $200 Inflatable Raft, Takes Brutal Wipeouts (Video)",
+      "url": "https://www.surfer.com/news/jamie-obrien-outer-reefs-raft-towing-video",
+      "feed": "surfer.com",
+      "published": "2026-12-29",
+      "topic": "파도/스펙터클",
+      "headlineType": "수치충격",
+      "metric": "조회수",
+      "reason": "제이미 오브라이언이 약 200달러짜리 물놀이 튜브를 타고 오아후 아우터 리프의 거대한 파도에 견인돼 들어갔습니다. 장난감과 빅웨이브의 낙차가 훅입니다. 50피트는 영상 제목의 주장이고 본인은 25피트쯤이라고 말해 수치를 단정하면 안 됩니다.",
+      "status": "pending"
+    },
+    {
+      "index": 4,
+      "title": "Man Casually Wrestles Great White Sharks with Bare Hands in Bizarre Bonding Exercise (Video)",
+      "url": "https://www.surfer.com/news/great-white-shark-daniel-botelho-video",
+      "feed": "surfer.com",
+      "published": "2026-12-29",
+      "topic": "해양생물",
+      "headlineType": "경고",
+      "metric": "조회수",
+      "reason": "수중 사진가 다니엘 보텔류가 백상아리를 맨손으로 만지며 함께 잠수해도 되는지 가늠한다고 주장합니다. 시선을 잡는 장면이지만 과학적 근거가 없고 상어 보호 단체는 접촉을 말리므로 '따라 하면 안 된다'는 경고형으로 풀어야 합니다.",
+      "status": "pending"
+    },
+    {
+      "index": 5,
+      "title": "Where Surfers Will Travel in 2027: Emerging Hotspots, Off‑Grid Escapes and Sten Do Surf Trips",
+      "url": "https://www.surfer.com/culture/best-surf-travel-2027",
+      "feed": "surfer.com",
+      "published": "2026-12-27",
+      "topic": "씬/담론",
+      "headlineType": "리스트",
+      "metric": "저장",
+      "reason": "운동 여행, 디지털 디톡스, 환율 따져 가기, 붐비는 곳 피하기 등 2027년 서프 트립 흐름을 발리, 스리랑카, 필리핀 같은 목적지와 함께 정리했습니다. 한국 서퍼에게 직접 관련이 있고 연말연초에 저장해 두기 좋습니다.",
+      "status": "pending"
+    }
+  ]
+}
