@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T02:36:06+00:00",
+  "candidates": [
+    {
+      "index": 1,
+      "title": "18-Year-Old Steve Roberson Makes a Case For Ride of the Year at Jaws (Photos)",
+      "url": "https://www.surfer.com/news/18-year-old-steve-roberson-ride-of-the-year-jaws-photos",
+      "feed": "surfer.com",
+      "published": "2026-12-30",
+      "topic": "파도/스펙터클",
+      "headlineType": "수치충격",
+      "metric": "조회수",
+      "reason": "18세 스티브 로버슨이 12월 28일 마우이 조스에서 견인 없이 직접 패들로 거대한 파도를 잡고 배럴을 빠져나왔습니다. 10살에 조스를 처음 탔고 아버지와 할아버지도 이곳을 탄 3대 서퍼라는 이야기가 '18살'이라는 숫자를 받쳐 줍니다. '올해의 파도' 후보라는 평가는 매체의 의견이므로 확정처럼 쓰지 않아야 합니다.",
+      "status": "pending"
+    },
+    {
+      "index": 2,
+      "title": "How to keep surfing with bad knees",
+      "url": "https://www.surfertoday.com/surfing/how-to-keep-surfing-with-bad-knees",
+      "feed": "surfertoday.com",
+      "published": "2026-12-29",
+      "topic": "안전/시설",
+      "headlineType": "공감",
+      "metric": "저장",
+      "reason": "무릎이 아픈 서퍼를 위해 부상 유형, 재활, 복귀 시점을 정리한 글이라 '서핑하면 무릎이 아픈 사람'이라는 공감 훅이 바로 나옵니다. 한국 서퍼에게 직접 해당하고 저장해 둘 이유가 분명합니다. 의학 정보이므로 진단처럼 단정하지 않아야 합니다.",
+      "status": "pending"
+    },
+    {
+      "index": 3,
+      "title": "'Very Disappointed': World Surf League Axes Lower Trestles From 2027 Tour After El Niño Erosion",
+      "url": "https://www.surfer.com/news/wsl-lower-trestles-2027-el-nino",
+      "feed": "surfer.com",
+      "published": "2026-12-28",
+      "topic": "씬/담론",
+      "headlineType": "반전",
+      "metric": "댓글",
+      "reason": "WSL이 엘니뇨에 따른 침식 영향으로 로어 트레슬스를 2027년 챔피언십 투어에서 제외했습니다. 2028 LA 올림픽 서핑 개최 예정지라 '올림픽은 괜찮을까'라는 댓글거리가 생깁니다. 기후가 대회 일정까지 바꾼 반전 구도가 선명합니다.",
+      "status": "pending"
+    },
+    {
+      "index": 4,
+      "title": "RVCA Co-Founder, Momentum Generation Star Conan Hayes Has Died",
+      "url": "https://www.surfer.com/news/rvca-co-founder-momentum-generation-star-conan-hayes-has-died",
+      "feed": "surfer.com",
+      "published": "2026-12-31",
+      "topic": "인물/셀럽",
+      "headlineType": "선언",
+      "metric": "조회수",
+      "reason": "서핑·스트리트 브랜드 RVCA의 공동 창업자이자 '모멘텀 제너레이션'의 코난 헤이즈가 51세로 세상을 떠나 비서퍼에게도 닿을 수 있습니다. 1998년 테아후포 결승에서 10점 만점을 두 번 받고도 진 일화가 강한 서사입니다. 사인은 이 기사에 공식 확인이 없어 추측하면 안 되며, 말년의 정치·법적 논란은 카드에서 다루지 않는 것을 권합니다.",
+      "status": "pending"
+    },
+    {
+      "index": 5,
+      "title": "Jamie O'Brien Tows Into 50-Foot Waves on Oahu's Outer Reefs Riding a $200 Inflatable Raft, Takes Brutal Wipeouts (Video)",
+      "url": "https://www.surfer.com/news/jamie-obrien-outer-reefs-raft-towing-video",
+      "feed": "surfer.com",
+      "published": "2026-12-29",
+      "topic": "파도/스펙터클",
+      "headlineType": "비교",
+      "metric": "조회수",
+      "reason": "제이미 오브라이언이 약 200달러짜리 물놀이 튜브를 타고 오아후 아우터 리프의 큰 파도에 견인돼 들어갔습니다. 호수용 장난감과 빅웨이브의 낙차가 곧바로 훅이 됩니다. 50피트는 영상의 주장이고 본인은 25피트쯤이라고 말해 수치를 단정하면 안 됩니다.",
+      "status": "pending"
+    }
+  ]
+}
