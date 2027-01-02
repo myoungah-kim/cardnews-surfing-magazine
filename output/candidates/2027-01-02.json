@@ -1,0 +1,66 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02T02:40:57+00:00",
+  "candidates": [
+    {
+      "index": 1,
+      "title": "Struggling With Your Pop-Up? These 7 Fixes Will Transform Your Takeoffs",
+      "url": "https://www.surfer.com/news/how-to-fix-your-surf-pop-up",
+      "feed": "surfer.com",
+      "published": "2026-12-31",
+      "topic": "안전/시설",
+      "headlineType": "리스트",
+      "metric": "저장",
+      "reason": "버피, 패들 세 번 더, 망설이지 않기, 고관절 스트레칭, 스쿼트 버티기 등 테이크오프를 고치는 7가지 방법을 정리한 글입니다. '일어서다 다시 가라앉는' 장면은 초보 서퍼라면 바로 알아보는 상황이라 한국 독자에게 직접 닿습니다. 새해 첫 주에 저장해 두기 좋습니다.",
+      "status": "pending"
+    },
+    {
+      "index": 2,
+      "title": "How to keep surfing with bad knees",
+      "url": "https://www.surfertoday.com/surfing/how-to-keep-surfing-with-bad-knees",
+      "feed": "surfertoday.com",
+      "published": "2026-12-29",
+      "topic": "안전/시설",
+      "headlineType": "공감",
+      "metric": "저장",
+      "reason": "무릎이 아픈 서퍼를 위해 부상 유형, 재활, 복귀 시점을 정리한 글입니다. 프로 서퍼 연구에서 하체 부상의 72.5%가 뒷다리에 생겼다는 수치가 있어 '서핑하고 나면 뒷무릎이 아픈 사람'이라는 공감 훅이 나옵니다.",
+      "status": "pending"
+    },
+    {
+      "index": 3,
+      "title": "'Very Disappointed': World Surf League Axes Lower Trestles From 2027 Tour After El Niño Erosion",
+      "url": "https://www.surfer.com/news/wsl-lower-trestles-2027-el-nino",
+      "feed": "surfer.com",
+      "published": "2026-12-28",
+      "topic": "씬/담론",
+      "headlineType": "반전",
+      "metric": "댓글",
+      "reason": "WSL이 엘니뇨 영향으로 대회 시설을 보장하기 어렵다며 로어 트레슬스를 2027년 챔피언십 투어에서 뺐습니다. 2028 LA 올림픽 서핑 개최 예정지라 '올림픽은 괜찮을까'라는 댓글거리가 생깁니다. 조직위는 준비가 계획대로라고 밝혔습니다.",
+      "status": "pending"
+    },
+    {
+      "index": 4,
+      "title": "18-Year-Old Steve Roberson Makes a Case For Ride of the Year at Jaws (Photos)",
+      "url": "https://www.surfer.com/news/18-year-old-steve-roberson-ride-of-the-year-jaws-photos",
+      "feed": "surfer.com",
+      "published": "2026-12-30",
+      "topic": "파도/스펙터클",
+      "headlineType": "수치충격",
+      "metric": "조회수",
+      "reason": "18세 스티브 로버슨이 12월 28일 마우이 조스에서 견인 없이 직접 패들로 거대한 파도를 잡아 배럴을 통과했습니다. 10살에 조스를 처음 탔고 아버지와 할아버지도 이곳을 탄 이야기가 '18살'이라는 숫자를 받쳐 줍니다.",
+      "status": "pending"
+    },
+    {
+      "index": 5,
+      "title": "RVCA Co-Founder, Momentum Generation Star Conan Hayes Has Died",
+      "url": "https://www.surfer.com/news/rvca-co-founder-momentum-generation-star-conan-hayes-has-died",
+      "feed": "surfer.com",
+      "published": "2026-12-31",
+      "topic": "인물/셀럽",
+      "headlineType": "선언",
+      "metric": "조회수",
+      "reason": "서핑·스트리트 브랜드 RVCA의 공동 창업자이자 '모멘텀 제너레이션'의 코난 헤이즈가 51세로 세상을 떠났습니다. 1998년 테아후포 결승에서 10점 만점을 두 번 받고도 진 일화가 강한 서사이며, 브랜드를 아는 비서퍼에게도 닿을 수 있습니다.",
+      "status": "pending"
+    }
+  ]
+}
